@@ -3,15 +3,15 @@
   "name": "Alibaba Group Holding Limited",
   "price": 89.68,
   "market_cap": 223100977152,
-  "revenue_ttm": 160829357853.39133,
-  "net_income_ttm": 17624794955.529804,
-  "ocf_ttm": 12652861593.101477,
+  "revenue_ttm": 160606994184.03693,
+  "net_income_ttm": 17600426804.526535,
+  "ocf_ttm": 12635367668.054283,
   "capex_ttm": 0.0,
   "sbc_ttm": 0.0,
   "buyback_ttm": 0.0,
-  "total_debt": 40212644283.58591,
-  "cash_and_equivalents": 64296076690.39414,
-  "book_value_ttm": 176822977019.9702,
+  "total_debt": 40157046031.76989,
+  "cash_and_equivalents": 64207180535.30906,
+  "book_value_ttm": 176578500473.39236,
   "shares_outstanding": 2487744939,
   "beta": 0.8,
   "roe": 9.7,
@@ -20,5 +20,5 @@
   "dividend_yield": 117.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-11-28T23:22:55Z"
+  "last_updated": "2026-11-29T05:32:38Z"
 }
