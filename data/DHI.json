@@ -1,8 +1,8 @@
 {
   "ticker": "DHI",
   "name": "D.R. Horton, Inc.",
-  "price": 156.8,
-  "market_cap": 41958989824,
+  "price": 153.01,
+  "market_cap": 40944799744,
   "revenue_ttm": 33043300000.0,
   "net_income_ttm": 2889400000.0,
   "ocf_ttm": 3507200000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 267595589,
   "beta": 1.37,
   "roe": 12.12,
-  "analyst_growth_estimate": 1.02,
+  "analyst_growth_estimate": 1.0,
   "forward_eps": 10.80315,
   "dividend_yield": 128.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-11-30T06:02:56Z"
+  "last_updated": "2026-11-30T19:01:47Z"
 }

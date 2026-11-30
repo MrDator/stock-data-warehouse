@@ -1,8 +1,8 @@
 {
   "ticker": "HD",
   "name": "Home Depot, Inc. (The)",
-  "price": 362.15,
-  "market_cap": 361372188672,
+  "price": 360.42,
+  "market_cap": 359645904896,
   "revenue_ttm": 171222000000.0,
   "net_income_ttm": 14339000000.0,
   "ocf_ttm": 18843000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.95,
   "roe": 94.8,
   "analyst_growth_estimate": 0.1,
-  "forward_eps": 15.71851,
+  "forward_eps": 15.74606,
   "dividend_yield": 257.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-11-30T05:59:44Z"
+  "last_updated": "2026-11-30T19:01:00Z"
 }
