@@ -1,8 +1,8 @@
 {
   "ticker": "AMGN",
   "name": "Amgen Inc.",
-  "price": 469.54,
-  "market_cap": 253979590656,
+  "price": 466.52,
+  "market_cap": 252346023936,
   "revenue_ttm": 38903000000.0,
   "net_income_ttm": 9391000000.0,
   "ocf_ttm": 12035000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 540911490,
   "beta": 1.2,
   "roe": 78.35,
-  "analyst_growth_estimate": 12.08,
+  "analyst_growth_estimate": 12.18,
   "forward_eps": 25.12565,
-  "dividend_yield": 213.0,
+  "dividend_yield": 216.0,
   "sector_type": "BioTech",
   "currency_code": "USD",
-  "last_updated": "2026-11-30T19:00:56Z"
+  "last_updated": "2026-12-01T14:10:38Z"
 }

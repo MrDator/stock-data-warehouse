@@ -1,8 +1,8 @@
 {
   "ticker": "O",
   "name": "Realty Income Corporation",
-  "price": 59.895,
-  "market_cap": 57120595968,
+  "price": 59.62,
+  "market_cap": 56858333184,
   "revenue_ttm": 6066845000.0,
   "net_income_ttm": 1355748000.0,
   "ocf_ttm": 4148994000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 950997048,
   "beta": 0.65,
   "roe": 3.48,
-  "analyst_growth_estimate": 2.81,
+  "analyst_growth_estimate": 2.83,
   "forward_eps": 1.55302,
-  "dividend_yield": 543.0,
+  "dividend_yield": 551.0,
   "sector_type": "REIT",
   "currency_code": "USD",
-  "last_updated": "2026-11-30T18:56:32Z"
+  "last_updated": "2026-12-01T14:08:30Z"
 }

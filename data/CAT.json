@@ -1,8 +1,8 @@
 {
   "ticker": "CAT",
   "name": "Caterpillar, Inc.",
-  "price": 576.81,
-  "market_cap": 263944896512,
+  "price": 572.28,
+  "market_cap": 261872009216,
   "revenue_ttm": 77773000000.0,
   "net_income_ttm": 11831000000.0,
   "ocf_ttm": 14184000000.0,
@@ -16,9 +16,9 @@
   "beta": 1.6,
   "roe": 56.14,
   "analyst_growth_estimate": 20.0,
-  "forward_eps": 32.18296,
-  "dividend_yield": 116.0,
+  "forward_eps": 32.16057,
+  "dividend_yield": 114.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-11-30T18:58:42Z"
+  "last_updated": "2026-12-01T14:09:54Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "LPX",
   "name": "Louisiana-Pacific Corporation",
-  "price": 79.0401,
-  "market_cap": 5527051776,
+  "price": 78.52,
+  "market_cap": 5490682368,
   "revenue_ttm": 2496000000.0,
   "net_income_ttm": 68000000.0,
   "ocf_ttm": 281000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 69927181,
   "beta": 1.69,
   "roe": 3.91,
-  "analyst_growth_estimate": 12.48,
+  "analyst_growth_estimate": 12.27,
   "forward_eps": 2.66732,
-  "dividend_yield": 150.0,
+  "dividend_yield": 153.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-11-30T18:56:47Z"
+  "last_updated": "2026-12-01T14:08:09Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "EXC",
   "name": "Exelon Corporation",
-  "price": 45.965,
-  "market_cap": 47569027072,
+  "price": 45.93,
+  "market_cap": 47532806144,
   "revenue_ttm": 25940000000.0,
   "net_income_ttm": 2638000000.0,
   "ocf_ttm": 6648000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1034896686,
   "beta": 0.8,
   "roe": 9.06,
-  "analyst_growth_estimate": 8.4,
+  "analyst_growth_estimate": 8.54,
   "forward_eps": 3.02276,
-  "dividend_yield": 360.0,
+  "dividend_yield": 366.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-11-30T18:58:46Z"
+  "last_updated": "2026-12-01T14:06:36Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "TXN",
   "name": "Texas Instruments Incorporated",
-  "price": 288.175,
-  "market_cap": 263325745152,
+  "price": 284.44,
+  "market_cap": 259912826880,
   "revenue_ttm": 20766000000.0,
   "net_income_ttm": 7113000000.0,
   "ocf_ttm": 9896000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 913770316,
   "beta": 1.39,
   "roe": 39.72,
-  "analyst_growth_estimate": 0.76,
+  "analyst_growth_estimate": 0.74,
   "forward_eps": 11.76091,
-  "dividend_yield": 216.0,
+  "dividend_yield": 214.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-11-30T18:59:30Z"
+  "last_updated": "2026-12-01T14:07:47Z"
 }
