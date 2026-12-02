@@ -1,8 +1,8 @@
 {
   "ticker": "DE",
   "name": "Deere & Company",
-  "price": 658.96,
-  "market_cap": 177672372224,
+  "price": 651.4,
+  "market_cap": 175633989632,
   "revenue_ttm": 46882000000.0,
   "net_income_ttm": 4873000000.0,
   "ocf_ttm": 7245000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 269625412,
   "beta": 0.9,
   "roe": 17.89,
-  "analyst_growth_estimate": 0.84,
+  "analyst_growth_estimate": 0.83,
   "forward_eps": 22.91071,
-  "dividend_yield": 98.0,
+  "dividend_yield": 99.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-01T14:10:28Z"
+  "last_updated": "2026-12-02T14:51:34Z"
 }

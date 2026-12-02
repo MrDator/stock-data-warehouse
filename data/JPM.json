@@ -1,8 +1,8 @@
 {
   "ticker": "JPM",
   "name": "JP Morgan Chase & Co.",
-  "price": 322.31,
-  "market_cap": 855929520128,
+  "price": 329.57,
+  "market_cap": 875209293824,
   "revenue_ttm": 198653000000.0,
   "net_income_ttm": 65979000000.0,
   "ocf_ttm": -84159000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 2655609509,
   "beta": 1.02,
   "roe": 18.01,
-  "analyst_growth_estimate": 8.56,
+  "analyst_growth_estimate": 8.7,
   "forward_eps": 25.68037,
-  "dividend_yield": 205.0,
+  "dividend_yield": 204.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-01T14:11:09Z"
+  "last_updated": "2026-12-02T14:57:06Z"
 }

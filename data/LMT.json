@@ -1,8 +1,8 @@
 {
   "ticker": "LMT",
   "name": "Lockheed Martin Corporation",
-  "price": 610.65,
-  "market_cap": 141062995968,
+  "price": 605.26,
+  "market_cap": 139817877504,
   "revenue_ttm": 79116000000.0,
   "net_income_ttm": 6513000000.0,
   "ocf_ttm": 10112000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 231004640,
   "beta": 0.8,
   "roe": 80.19,
-  "analyst_growth_estimate": 5.35,
+  "analyst_growth_estimate": 5.41,
   "forward_eps": 33.33392,
-  "dividend_yield": 236.0,
+  "dividend_yield": 240.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-01T14:10:51Z"
+  "last_updated": "2026-12-02T14:54:09Z"
 }
