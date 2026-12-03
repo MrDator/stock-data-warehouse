@@ -1,10 +1,10 @@
 {
   "ticker": "DLR",
   "name": "Digital Realty Trust, Inc.",
-  "price": 171.9599,
-  "market_cap": 66202992640,
-  "revenue_ttm": 5172262000.0,
-  "net_income_ttm": 473267000.0,
+  "price": 171.355,
+  "market_cap": 65970110464,
+  "revenue_ttm": 6749496000.0,
+  "net_income_ttm": 541079000.0,
   "ocf_ttm": 1633633000.0,
   "capex_ttm": 0.0,
   "sbc_ttm": 78018000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 378325884,
   "beta": 1.0,
   "roe": 3.34,
-  "analyst_growth_estimate": 0.09,
+  "analyst_growth_estimate": 0.08,
   "forward_eps": 2.89259,
-  "dividend_yield": 287.0,
+  "dividend_yield": 285.0,
   "sector_type": "REIT",
   "currency_code": "USD",
-  "last_updated": "2026-12-02T14:57:04Z"
+  "last_updated": "2026-12-03T19:21:49Z"
 }

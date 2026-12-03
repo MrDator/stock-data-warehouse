@@ -1,8 +1,8 @@
 {
   "ticker": "GOOGL",
   "name": "Alphabet Inc.",
-  "price": 295.46,
-  "market_cap": 3632384966656,
+  "price": 291.06,
+  "market_cap": 3578291552256,
   "revenue_ttm": 471098000000.0,
   "net_income_ttm": 235694000000.0,
   "ocf_ttm": 179551000000.0,
@@ -16,9 +16,9 @@
   "beta": 1.23,
   "roe": 44.29,
   "analyst_growth_estimate": 20.0,
-  "forward_eps": 15.29738,
-  "dividend_yield": 29.0,
+  "forward_eps": 15.40719,
+  "dividend_yield": 30.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-02T14:56:08Z"
+  "last_updated": "2026-12-03T19:20:28Z"
 }

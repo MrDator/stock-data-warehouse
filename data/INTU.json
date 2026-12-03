@@ -1,8 +1,8 @@
 {
   "ticker": "INTU",
   "name": "Intuit Inc.",
-  "price": 274.55,
-  "market_cap": 72335507456,
+  "price": 270.83,
+  "market_cap": 71355400192,
   "revenue_ttm": 21917000000.0,
   "net_income_ttm": 4815000000.0,
   "ocf_ttm": 9263000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 263469358,
   "beta": 0.92,
   "roe": 25.64,
-  "analyst_growth_estimate": 18.6,
-  "forward_eps": 25.90136,
-  "dividend_yield": 202.0,
+  "analyst_growth_estimate": 17.92,
+  "forward_eps": 25.8455,
+  "dividend_yield": 200.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-02T14:53:33Z"
+  "last_updated": "2026-12-03T19:18:51Z"
 }

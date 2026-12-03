@@ -1,10 +1,10 @@
 {
   "ticker": "BA",
   "name": "Boeing Company (The)",
-  "price": 176.785,
-  "market_cap": 140093259776,
-  "revenue_ttm": 70353000000.0,
-  "net_income_ttm": 8100000000.0,
+  "price": 173.27,
+  "market_cap": 137307799552,
+  "revenue_ttm": 93623000000.0,
+  "net_income_ttm": 2763000000.0,
   "ocf_ttm": 3771000000.0,
   "capex_ttm": 4157000000.0,
   "sbc_ttm": 430000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-02T14:53:03Z"
+  "last_updated": "2026-12-03T19:20:34Z"
 }

@@ -1,10 +1,10 @@
 {
   "ticker": "TGT",
   "name": "Target Corporation",
-  "price": 171.1283,
-  "market_cap": 77476995072,
-  "revenue_ttm": 82435000000.0,
-  "net_income_ttm": 3703000000.0,
+  "price": 176.3999,
+  "market_cap": 79863668736,
+  "revenue_ttm": 107705000000.0,
+  "net_income_ttm": 4392000000.0,
   "ocf_ttm": 8723000000.0,
   "capex_ttm": 4267000000.0,
   "sbc_ttm": 302000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 452742139,
   "beta": 0.93,
   "roe": 29.02,
-  "analyst_growth_estimate": 1.82,
-  "forward_eps": 9.77656,
-  "dividend_yield": 271.0,
+  "analyst_growth_estimate": 1.76,
+  "forward_eps": 9.76942,
+  "dividend_yield": 263.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-02T14:55:13Z"
+  "last_updated": "2026-12-03T19:19:16Z"
 }

@@ -1,10 +1,10 @@
 {
   "ticker": "AMZN",
   "name": "Amazon.com, Inc.",
-  "price": 264.74,
-  "market_cap": 2862670151680,
-  "revenue_ttm": 596849000000.0,
-  "net_income_ttm": 72132000000.0,
+  "price": 258.69,
+  "market_cap": 2797250805760,
+  "revenue_ttm": 777018000000.0,
+  "net_income_ttm": 93319000000.0,
   "ocf_ttm": 158438000000.0,
   "capex_ttm": 196079000000.0,
   "sbc_ttm": 18682000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-02T14:54:27Z"
+  "last_updated": "2026-12-03T19:19:25Z"
 }
