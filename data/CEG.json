@@ -1,8 +1,8 @@
 {
   "ticker": "CEG",
   "name": "Constellation Energy Corporatio",
-  "price": 265.43,
-  "market_cap": 93327441920,
+  "price": 263.5,
+  "market_cap": 92648841216,
   "revenue_ttm": 34250000000.0,
   "net_income_ttm": 4370000000.0,
   "ocf_ttm": 5784000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 800000000.0,
   "book_value_ttm": 32712000000.0,
   "shares_outstanding": 351608504,
-  "beta": 1.13,
+  "beta": 1.15,
   "roe": 18.34,
   "analyst_growth_estimate": 10.0,
   "forward_eps": 13.40093,
   "dividend_yield": 65.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:18:42Z"
+  "last_updated": "2026-12-04T12:55:09Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "CDNS",
   "name": "Cadence Design Systems, Inc.",
-  "price": 306.77,
-  "market_cap": 84171243520,
+  "price": 306.2,
+  "market_cap": 84014858240,
   "revenue_ttm": 6132096000.0,
   "net_income_ttm": 1380619000.0,
   "ocf_ttm": 1967931000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 1452020000.0,
   "book_value_ttm": 6875251000.0,
   "shares_outstanding": 274379000,
-  "beta": 1.1,
+  "beta": 1.11,
   "roe": 22.87,
   "analyst_growth_estimate": 15.17,
   "forward_eps": 9.84527,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:19:56Z"
+  "last_updated": "2026-12-04T12:53:26Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "FTNT",
   "name": "Fortinet, Inc.",
-  "price": 165.72324,
-  "market_cap": 121758482432,
+  "price": 164.58,
+  "market_cap": 120918532096,
   "revenue_ttm": 7880900000.0,
   "net_income_ttm": 2282300000.0,
   "ocf_ttm": 3686900000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 4799000000.0,
   "book_value_ttm": 2246800000.0,
   "shares_outstanding": 734709741,
-  "beta": 1.04,
+  "beta": 1.01,
   "roe": 153.08,
-  "analyst_growth_estimate": 40.12,
+  "analyst_growth_estimate": 39.84,
   "forward_eps": 3.90142,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:22:32Z"
+  "last_updated": "2026-12-04T12:51:09Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "DDOG",
   "name": "Datadog, Inc.",
-  "price": 195.81,
-  "market_cap": 70695739392,
+  "price": 190.53,
+  "market_cap": 68789436416,
   "revenue_ttm": 4278164000.0,
   "net_income_ttm": 262015000.0,
   "ocf_ttm": 1267515000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 5233587000.0,
   "book_value_ttm": 4715812000.0,
   "shares_outstanding": 337307033,
-  "beta": 1.51,
+  "beta": 1.59,
   "roe": 6.43,
-  "analyst_growth_estimate": 45.0,
+  "analyst_growth_estimate": 44.62,
   "forward_eps": 3.18868,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:19:33Z"
+  "last_updated": "2026-12-04T12:52:03Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "COST",
   "name": "Costco Wholesale Corporation",
-  "price": 1097.96,
-  "market_cap": 486538280960,
+  "price": 1095.26,
+  "market_cap": 485341855744,
   "revenue_ttm": 303154000000.0,
   "net_income_ttm": 9226000000.0,
   "ocf_ttm": 15817000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 21301000000.0,
   "book_value_ttm": 35803000000.0,
   "shares_outstanding": 443129349,
-  "beta": 0.85,
+  "beta": 0.82,
   "roe": 28.4,
-  "analyst_growth_estimate": 12.96,
+  "analyst_growth_estimate": 12.93,
   "forward_eps": 25.06,
   "dividend_yield": 54.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:17:50Z"
+  "last_updated": "2026-12-04T12:52:54Z"
 }

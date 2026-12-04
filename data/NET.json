@@ -1,8 +1,8 @@
 {
   "ticker": "NET",
   "name": "Cloudflare, Inc.",
-  "price": 382.185,
-  "market_cap": 136972140544,
+  "price": 373.65,
+  "market_cap": 133913264128,
   "revenue_ttm": 2732836000.0,
   "net_income_ttm": -239050000.0,
   "ocf_ttm": 681670000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 5128693000.0,
   "book_value_ttm": 1464802000.0,
   "shares_outstanding": 325093979,
-  "beta": 1.37,
+  "beta": 1.29,
   "roe": -17.0,
   "analyst_growth_estimate": 39.2,
   "forward_eps": 1.86906,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:22:31Z"
+  "last_updated": "2026-12-04T12:52:25Z"
 }

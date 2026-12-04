@@ -1,8 +1,8 @@
 {
   "ticker": "SO",
   "name": "Southern Company (The)",
-  "price": 96.01,
-  "market_cap": 111780700160,
+  "price": 96.15,
+  "market_cap": 111943696384,
   "revenue_ttm": 31198000000.0,
   "net_income_ttm": 4992000000.0,
   "ocf_ttm": 10477000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1164261029,
   "beta": 0.8,
   "roe": 11.9,
-  "analyst_growth_estimate": 9.37,
+  "analyst_growth_estimate": 9.38,
   "forward_eps": 4.93875,
-  "dividend_yield": 317.0,
+  "dividend_yield": 316.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:37Z"
+  "last_updated": "2026-12-04T12:54:24Z"
 }

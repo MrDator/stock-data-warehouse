@@ -1,8 +1,8 @@
 {
   "ticker": "ADBE",
   "name": "Adobe Inc.",
-  "price": 218.22784,
-  "market_cap": 84934279168,
+  "price": 217.81,
+  "market_cap": 84771651584,
   "revenue_ttm": 25970000000.0,
   "net_income_ttm": 7284000000.0,
   "ocf_ttm": 10806000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 5639000000.0,
   "book_value_ttm": 11764000000.0,
   "shares_outstanding": 389200000,
-  "beta": 1.38,
+  "beta": 1.39,
   "roe": 61.9,
-  "analyst_growth_estimate": 8.02,
+  "analyst_growth_estimate": 8.18,
   "forward_eps": 27.40718,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:18:18Z"
+  "last_updated": "2026-12-04T12:52:35Z"
 }

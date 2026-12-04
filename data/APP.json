@@ -1,8 +1,8 @@
 {
   "ticker": "APP",
   "name": "Applovin Corporation",
-  "price": 399.12,
-  "market_cap": 132237271040,
+  "price": 400.83,
+  "market_cap": 132803821568,
   "revenue_ttm": 7608894000.0,
   "net_income_ttm": 5013322000.0,
   "ocf_ttm": 4903009000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 3173731000.0,
   "book_value_ttm": 3298702000.0,
   "shares_outstanding": 301258338,
-  "beta": 2.5,
+  "beta": 2.21,
   "roe": 210.09,
   "analyst_growth_estimate": 20.0,
   "forward_eps": 20.945,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:52Z"
+  "last_updated": "2026-12-04T12:52:53Z"
 }

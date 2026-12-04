@@ -1,8 +1,8 @@
 {
   "ticker": "WELL",
   "name": "Welltower Inc.",
-  "price": 248.13,
-  "market_cap": 182030614528,
+  "price": 250.74,
+  "market_cap": 183945347072,
   "revenue_ttm": 12761143000.0,
   "net_income_ttm": 1502259000.0,
   "ocf_ttm": 3185745000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 2274910000.0,
   "book_value_ttm": 48581993000.0,
   "shares_outstanding": 733609863,
-  "beta": 0.79,
+  "beta": 0.77,
   "roe": 3.92,
   "analyst_growth_estimate": 10.0,
   "forward_eps": 2.975,
-  "dividend_yield": 139.0,
+  "dividend_yield": 136.0,
   "sector_type": "REIT",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:20:41Z"
+  "last_updated": "2026-12-04T12:51:17Z"
 }

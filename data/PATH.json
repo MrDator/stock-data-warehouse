@@ -1,8 +1,8 @@
 {
   "ticker": "PATH",
   "name": "UiPath, Inc.",
-  "price": 11.535,
-  "market_cap": 6011527680,
+  "price": 11.41,
+  "market_cap": 5946383360,
   "revenue_ttm": 1720858000.0,
   "net_income_ttm": 361915000.0,
   "ocf_ttm": 373246000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 1283990000.0,
   "book_value_ttm": 1948551000.0,
   "shares_outstanding": 456464703,
-  "beta": 1.04,
-  "roe": 20.03,
+  "beta": 1.0,
+  "roe": 13.06,
   "analyst_growth_estimate": 45.0,
-  "forward_eps": 0.92241,
+  "forward_eps": 0.90207,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:20:45Z"
+  "last_updated": "2026-12-04T12:52:47Z"
 }

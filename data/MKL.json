@@ -1,8 +1,8 @@
 {
   "ticker": "MKL",
   "name": "Markel Group Inc.",
-  "price": 1903.19,
-  "market_cap": 23274805248,
+  "price": 1917.05,
+  "market_cap": 23444303872,
   "revenue_ttm": 16174377000.0,
   "net_income_ttm": 1792617000.0,
   "ocf_ttm": 2052991000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 11447438000.0,
   "book_value_ttm": 18507308000.0,
   "shares_outstanding": 12229365,
-  "beta": 0.58,
+  "beta": 0.56,
   "roe": 9.75,
   "analyst_growth_estimate": 15.0,
   "forward_eps": 120.71333,
   "dividend_yield": 0.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:18:32Z"
+  "last_updated": "2026-12-04T12:51:18Z"
 }

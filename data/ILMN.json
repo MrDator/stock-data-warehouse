@@ -1,8 +1,8 @@
 {
   "ticker": "ILMN",
   "name": "Illumina, Inc.",
-  "price": 218.14,
-  "market_cap": 32982767616,
+  "price": 217.69,
+  "market_cap": 32914728960,
   "revenue_ttm": 3379000000.0,
   "net_income_ttm": 688000000.0,
   "ocf_ttm": 1313000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 1337000000.0,
   "book_value_ttm": 3145000000.0,
   "shares_outstanding": 151200000,
-  "beta": 1.45,
+  "beta": 1.47,
   "roe": 32.39,
   "analyst_growth_estimate": 0.54,
   "forward_eps": 6.18268,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:17:27Z"
+  "last_updated": "2026-12-04T12:53:48Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "HON",
   "name": "Honeywell International Inc.",
-  "price": 237.63,
-  "market_cap": 75413905408,
+  "price": 237.32,
+  "market_cap": 75315527680,
   "revenue_ttm": 30716000000.0,
   "net_income_ttm": 7052000000.0,
   "ocf_ttm": 1947000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 6186000000.0,
   "book_value_ttm": 22417000000.0,
   "shares_outstanding": 317358518,
-  "beta": 0.88,
+  "beta": 0.85,
   "roe": 44.39,
-  "analyst_growth_estimate": 5.3,
+  "analyst_growth_estimate": 5.29,
   "forward_eps": 9.87567,
-  "dividend_yield": 119.0,
+  "dividend_yield": 118.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:18:12Z"
+  "last_updated": "2026-12-04T12:53:30Z"
 }

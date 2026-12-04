@@ -1,8 +1,8 @@
 {
   "ticker": "ZS",
   "name": "Zscaler, Inc.",
-  "price": 306.4,
-  "market_cap": 50288947200,
+  "price": 302.75,
+  "market_cap": 49689964544,
   "revenue_ttm": 3352523000.0,
   "net_income_ttm": -63179000.0,
   "ocf_ttm": 1129654000.0,
@@ -12,13 +12,13 @@
   "total_debt": 1855824000.0,
   "cash_and_equivalents": 3474151000.0,
   "book_value_ttm": 2598261000.0,
-  "shares_outstanding": 164128422,
-  "beta": 0.84,
+  "shares_outstanding": 164128710,
+  "beta": 0.8,
   "roe": -3.31,
   "analyst_growth_estimate": 20.5,
   "forward_eps": 5.63236,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:20:04Z"
+  "last_updated": "2026-12-04T12:51:40Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "PG",
   "name": "Procter & Gamble Company (The)",
-  "price": 174.845,
-  "market_cap": 405252767744,
+  "price": 175.15,
+  "market_cap": 405959671808,
   "revenue_ttm": 87923000000.0,
   "net_income_ttm": 16026000000.0,
   "ocf_ttm": 19915000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 2317783143,
   "beta": 0.8,
   "roe": 29.61,
-  "analyst_growth_estimate": 3.97,
-  "forward_eps": 7.43052,
-  "dividend_yield": 250.0,
+  "analyst_growth_estimate": 3.95,
+  "forward_eps": 7.43765,
+  "dividend_yield": 249.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:22:34Z"
+  "last_updated": "2026-12-04T12:52:16Z"
 }

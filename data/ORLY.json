@@ -1,8 +1,8 @@
 {
   "ticker": "ORLY",
   "name": "O'Reilly Automotive, Inc.",
-  "price": 91.575,
-  "market_cap": 73447604224,
+  "price": 90.85,
+  "market_cap": 72866119680,
   "revenue_ttm": 18988156000.0,
   "net_income_ttm": 2710099000.0,
   "ocf_ttm": 3231647000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 194445000.0,
   "book_value_ttm": -2092608000.0,
   "shares_outstanding": 802048733,
-  "beta": 0.55,
+  "beta": 0.53,
   "roe": 0.0,
-  "analyst_growth_estimate": 10.93,
+  "analyst_growth_estimate": 11.12,
   "forward_eps": 3.66682,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:17:58Z"
+  "last_updated": "2026-12-04T12:53:50Z"
 }

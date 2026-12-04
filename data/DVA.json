@@ -1,8 +1,8 @@
 {
   "ticker": "DVA",
   "name": "DaVita Inc.",
-  "price": 161.66,
-  "market_cap": 10168414208,
+  "price": 162.8,
+  "market_cap": 10240119808,
   "revenue_ttm": 14033688000.0,
   "net_income_ttm": 805010000.0,
   "ocf_ttm": 2221916000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 566302000.0,
   "book_value_ttm": -591087000.0,
   "shares_outstanding": 62900000,
-  "beta": 0.86,
+  "beta": 0.89,
   "roe": 96.79,
-  "analyst_growth_estimate": 8.89,
+  "analyst_growth_estimate": 8.95,
   "forward_eps": 16.91868,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:18:01Z"
+  "last_updated": "2026-12-04T12:53:11Z"
 }

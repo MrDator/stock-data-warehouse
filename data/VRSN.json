@@ -1,8 +1,8 @@
 {
   "ticker": "VRSN",
   "name": "VeriSign, Inc.",
-  "price": 330.23,
-  "market_cap": 29621630976,
+  "price": 326.59,
+  "market_cap": 29295122432,
   "revenue_ttm": 1731800000.0,
   "net_income_ttm": 849800000.0,
   "ocf_ttm": 1061900000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 476100000.0,
   "book_value_ttm": -2284700000.0,
   "shares_outstanding": 89700000,
-  "beta": 0.67,
+  "beta": 0.65,
   "roe": 0.0,
-  "analyst_growth_estimate": 11.21,
+  "analyst_growth_estimate": 11.09,
   "forward_eps": 10.96282,
-  "dividend_yield": 97.0,
+  "dividend_yield": 99.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:17:59Z"
+  "last_updated": "2026-12-04T12:54:17Z"
 }

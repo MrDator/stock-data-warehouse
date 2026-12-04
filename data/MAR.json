@@ -1,8 +1,8 @@
 {
   "ticker": "MAR",
   "name": "Marriott International",
-  "price": 426.675,
-  "market_cap": 109870686208,
+  "price": 424.05,
+  "market_cap": 109194739712,
   "revenue_ttm": 27420000000.0,
   "net_income_ttm": 2653000000.0,
   "ocf_ttm": 4068000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 453000000.0,
   "book_value_ttm": -5084000000.0,
   "shares_outstanding": 257504397,
-  "beta": 1.14,
+  "beta": 1.11,
   "roe": 0.0,
   "analyst_growth_estimate": 20.0,
   "forward_eps": 13.44827,
-  "dividend_yield": 68.0,
+  "dividend_yield": 69.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:18:40Z"
+  "last_updated": "2026-12-04T12:54:00Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "QCOM",
   "name": "QUALCOMM Incorporated",
-  "price": 166.37,
-  "market_cap": 178015895552,
+  "price": 169.03,
+  "market_cap": 180862091264,
   "revenue_ttm": 43120000000.0,
   "net_income_ttm": 13627000000.0,
   "ocf_ttm": 11145000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 7681000000.0,
   "book_value_ttm": 30401000000.0,
   "shares_outstanding": 1070000000,
-  "beta": 1.76,
+  "beta": 1.73,
   "roe": 52.81,
-  "analyst_growth_estimate": 10.02,
+  "analyst_growth_estimate": 10.01,
   "forward_eps": 12.1817,
-  "dividend_yield": 221.0,
+  "dividend_yield": 218.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:19:42Z"
+  "last_updated": "2026-12-04T12:55:39Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "KDP",
   "name": "Keurig Dr Pepper Inc.",
-  "price": 35.055,
-  "market_cap": 50045042688,
+  "price": 34.99,
+  "market_cap": 49952251904,
   "revenue_ttm": 23128000000.0,
   "net_income_ttm": 1647000000.0,
   "ocf_ttm": 2932000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1427615017,
   "beta": 0.8,
   "roe": 6.01,
-  "analyst_growth_estimate": 5.14,
+  "analyst_growth_estimate": 5.13,
   "forward_eps": 2.52741,
-  "dividend_yield": 262.0,
+  "dividend_yield": 263.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:31Z"
+  "last_updated": "2026-12-04T12:54:30Z"
 }

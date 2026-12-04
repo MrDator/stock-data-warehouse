@@ -1,8 +1,8 @@
 {
   "ticker": "D",
   "name": "Dominion Energy, Inc.",
-  "price": 69.955,
-  "market_cap": 61530046464,
+  "price": 69.83,
+  "market_cap": 61420101632,
   "revenue_ttm": 19256000000.0,
   "net_income_ttm": 3354000000.0,
   "ocf_ttm": 4176000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 435000000.0,
   "book_value_ttm": 29554000000.0,
   "shares_outstanding": 879566078,
-  "beta": 0.59,
+  "beta": 0.57,
   "roe": 8.82,
   "analyst_growth_estimate": 0.07,
   "forward_eps": 3.81916,
   "dividend_yield": 382.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:20:00Z"
+  "last_updated": "2026-12-04T12:53:53Z"
 }

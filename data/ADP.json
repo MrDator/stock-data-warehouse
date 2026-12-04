@@ -1,8 +1,8 @@
 {
   "ticker": "ADP",
   "name": "Automatic Data Processing, Inc.",
-  "price": 313.695,
-  "market_cap": 123834056704,
+  "price": 315.21,
+  "market_cap": 124432113664,
   "revenue_ttm": 22263000000.0,
   "net_income_ttm": 4525600000.0,
   "ocf_ttm": 5449900000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 3277000000.0,
   "book_value_ttm": 5092100000.0,
   "shares_outstanding": 394759432,
-  "beta": 0.79,
+  "beta": 0.76,
   "roe": 78.94,
-  "analyst_growth_estimate": 12.09,
+  "analyst_growth_estimate": 12.23,
   "forward_eps": 13.52253,
-  "dividend_yield": 240.0,
+  "dividend_yield": 241.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:20:07Z"
+  "last_updated": "2026-12-04T12:50:47Z"
 }

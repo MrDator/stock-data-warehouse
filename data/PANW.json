@@ -1,8 +1,8 @@
 {
   "ticker": "PANW",
   "name": "Palo Alto Networks, Inc.",
-  "price": 472.54,
-  "market_cap": 387955359744,
+  "price": 461.91,
+  "market_cap": 379228127232,
   "revenue_ttm": 12451000000.0,
   "net_income_ttm": 455000000.0,
   "ocf_ttm": 4711000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 3055000000.0,
   "book_value_ttm": 28665000000.0,
   "shares_outstanding": 821000000,
-  "beta": 0.97,
+  "beta": 0.93,
   "roe": 2.44,
   "analyst_growth_estimate": 45.0,
   "forward_eps": 4.92208,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:22:05Z"
+  "last_updated": "2026-12-04T12:55:11Z"
 }

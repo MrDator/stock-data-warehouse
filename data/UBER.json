@@ -1,8 +1,8 @@
 {
   "ticker": "UBER",
   "name": "Uber Technologies, Inc.",
-  "price": 65.065,
-  "market_cap": 132864270336,
+  "price": 65.34,
+  "market_cap": 133417615360,
   "revenue_ttm": 56526000000.0,
   "net_income_ttm": 3465000000.0,
   "ocf_ttm": 10735000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 10068000000.0,
   "book_value_ttm": 27659000000.0,
   "shares_outstanding": 2041898070,
-  "beta": 1.31,
+  "beta": 1.29,
   "roe": 12.33,
   "analyst_growth_estimate": 45.0,
   "forward_eps": 4.40781,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:35Z"
+  "last_updated": "2026-12-04T12:51:41Z"
 }

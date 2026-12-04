@@ -1,8 +1,8 @@
 {
   "ticker": "ED",
   "name": "Consolidated Edison, Inc.",
-  "price": 120.46,
-  "market_cap": 44712824832,
+  "price": 120.39,
+  "market_cap": 44686839808,
   "revenue_ttm": 18071000000.0,
   "net_income_ttm": 2295000000.0,
   "ocf_ttm": 4305000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.8,
   "roe": 9.1,
   "analyst_growth_estimate": 10.0,
-  "forward_eps": 6.50327,
-  "dividend_yield": 297.0,
+  "forward_eps": 6.5039,
+  "dividend_yield": 295.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:19:45Z"
+  "last_updated": "2026-12-04T12:50:52Z"
 }

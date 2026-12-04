@@ -1,8 +1,8 @@
 {
   "ticker": "PYPL",
   "name": "PayPal Holdings, Inc.",
-  "price": 58.01,
-  "market_cap": 48186486784,
+  "price": 58.03,
+  "market_cap": 48203100160,
   "revenue_ttm": 34295000000.0,
   "net_income_ttm": 4727000000.0,
   "ocf_ttm": 7093000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 10280000000.0,
   "book_value_ttm": 19483000000.0,
   "shares_outstanding": 830658298,
-  "beta": 1.32,
+  "beta": 1.28,
   "roe": 23.82,
   "analyst_growth_estimate": 4.65,
   "forward_eps": 5.90358,
-  "dividend_yield": 95.0,
+  "dividend_yield": 97.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:19:06Z"
+  "last_updated": "2026-12-04T12:51:47Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "WDAY",
   "name": "Workday, Inc.",
-  "price": 170.59,
-  "market_cap": 40600420352,
+  "price": 170.55,
+  "market_cap": 40590901248,
   "revenue_ttm": 10155000000.0,
   "net_income_ttm": 1251000000.0,
   "ocf_ttm": 3081000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 3403000000.0,
   "book_value_ttm": 6460000000.0,
   "shares_outstanding": 194000000,
-  "beta": 1.01,
+  "beta": 1.03,
   "roe": 16.31,
   "analyst_growth_estimate": 45.0,
   "forward_eps": 13.15639,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:16Z"
+  "last_updated": "2026-12-04T12:54:48Z"
 }

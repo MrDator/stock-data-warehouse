@@ -1,8 +1,8 @@
 {
   "ticker": "BKNG",
   "name": "Booking Holdings Inc. Common St",
-  "price": 147.385,
-  "market_cap": 109610401792,
+  "price": 147.92,
+  "market_cap": 110008287232,
   "revenue_ttm": 28126000000.0,
   "net_income_ttm": 7178000000.0,
   "ocf_ttm": 9561000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 16249000000.0,
   "book_value_ttm": -10407000000.0,
   "shares_outstanding": 743701257,
-  "beta": 1.15,
+  "beta": 1.14,
   "roe": 0.0,
   "analyst_growth_estimate": 20.0,
   "forward_eps": 12.23486,
-  "dividend_yield": 111.0,
+  "dividend_yield": 114.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:17:31Z"
+  "last_updated": "2026-12-04T12:53:45Z"
 }

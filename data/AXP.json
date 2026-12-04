@@ -1,8 +1,8 @@
 {
   "ticker": "AXP",
   "name": "American Express Company",
-  "price": 313.08,
-  "market_cap": 209936416768,
+  "price": 313.06,
+  "market_cap": 209923014656,
   "revenue_ttm": 77587000000.0,
   "net_income_ttm": 12255000000.0,
   "ocf_ttm": 17626000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 45098000000.0,
   "book_value_ttm": 35797000000.0,
   "shares_outstanding": 670552018,
-  "beta": 1.08,
+  "beta": 1.07,
   "roe": 35.93,
-  "analyst_growth_estimate": 12.78,
+  "analyst_growth_estimate": 13.08,
   "forward_eps": 20.20503,
-  "dividend_yield": 119.0,
+  "dividend_yield": 121.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:46Z"
+  "last_updated": "2026-12-04T12:55:29Z"
 }

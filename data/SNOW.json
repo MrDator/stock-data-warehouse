@@ -1,8 +1,8 @@
 {
   "ticker": "SNOW",
   "name": "Snowflake Inc.",
-  "price": 292.0787,
-  "market_cap": 103045365760,
+  "price": 283.61,
+  "market_cap": 100057604096,
   "revenue_ttm": 5434647000.0,
   "net_income_ttm": -1090798000.0,
   "ocf_ttm": 1253253000.0,
@@ -14,11 +14,11 @@
   "book_value_ttm": 2149664000.0,
   "shares_outstanding": 352800000,
   "beta": 1.32,
-  "roe": -48.06,
-  "analyst_growth_estimate": 35.1,
-  "forward_eps": 3.12893,
+  "roe": -58.23,
+  "analyst_growth_estimate": 43.1,
+  "forward_eps": 3.13821,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:18Z"
+  "last_updated": "2026-12-04T12:54:08Z"
 }

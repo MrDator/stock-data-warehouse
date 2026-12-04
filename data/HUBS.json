@@ -1,8 +1,8 @@
 {
   "ticker": "HUBS",
   "name": "HubSpot, Inc.",
-  "price": 190.715,
-  "market_cap": 9313845248,
+  "price": 191.42,
+  "market_cap": 9348275200,
   "revenue_ttm": 3587046000.0,
   "net_income_ttm": 213289000.0,
   "ocf_ttm": 907037000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 1296756000.0,
   "book_value_ttm": 1627587000.0,
   "shares_outstanding": 48836461,
-  "beta": 1.14,
+  "beta": 1.17,
   "roe": 12.25,
   "analyst_growth_estimate": 45.0,
-  "forward_eps": 16.76691,
+  "forward_eps": 16.71632,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:25Z"
+  "last_updated": "2026-12-04T12:53:09Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "NEE",
   "name": "NextEra Energy, Inc.",
-  "price": 87.705,
-  "market_cap": 183944232960,
+  "price": 87.44,
+  "market_cap": 183388454912,
   "revenue_ttm": 28825000000.0,
   "net_income_ttm": 11636000000.0,
   "ocf_ttm": 14821000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 5579000000.0,
   "book_value_ttm": 61498000000.0,
   "shares_outstanding": 2097306049,
-  "beta": 0.6,
+  "beta": 0.59,
   "roe": 14.06,
   "analyst_growth_estimate": 10.0,
   "forward_eps": 4.37701,
   "dividend_yield": 285.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:17:20Z"
+  "last_updated": "2026-12-04T12:55:14Z"
 }

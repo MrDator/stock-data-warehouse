@@ -1,8 +1,8 @@
 {
   "ticker": "BRK-B",
   "name": "Berkshire Hathaway Inc. New",
-  "price": 573.6001,
-  "market_cap": 1218624487424,
+  "price": 574.46,
+  "market_cap": 1220451368960,
   "revenue_ttm": 438990000000.0,
   "net_income_ttm": 77084000000.0,
   "ocf_ttm": 45106000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 377435000000.0,
   "book_value_ttm": 761368000000.0,
   "shares_outstanding": 1403805594,
-  "beta": 0.57,
+  "beta": 0.55,
   "roe": 10.57,
-  "analyst_growth_estimate": 12.16,
+  "analyst_growth_estimate": 12.21,
   "forward_eps": 22.81662,
   "dividend_yield": 0.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:58Z"
+  "last_updated": "2026-12-04T12:54:19Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "STAG",
   "name": "Stag Industrial, Inc.",
-  "price": 36.69,
-  "market_cap": 7219290112,
+  "price": 36.84,
+  "market_cap": 7248805376,
   "revenue_ttm": 900517000.0,
   "net_income_ttm": 269105000.0,
   "ocf_ttm": 480342000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 12222000.0,
   "book_value_ttm": 3650272000.0,
   "shares_outstanding": 192821995,
-  "beta": 0.92,
+  "beta": 0.91,
   "roe": 7.6,
-  "analyst_growth_estimate": 2.26,
+  "analyst_growth_estimate": 2.27,
   "forward_eps": 0.88,
-  "dividend_yield": 419.0,
+  "dividend_yield": 421.0,
   "sector_type": "REIT",
   "currency_code": "USD",
-  "last_updated": "2026-12-03T19:21:13Z"
+  "last_updated": "2026-12-04T12:50:53Z"
 }
