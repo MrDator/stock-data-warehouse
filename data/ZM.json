@@ -1,8 +1,8 @@
 {
   "ticker": "ZM",
   "name": "Zoom Communications, Inc.",
-  "price": 90.91,
-  "market_cap": 26326390784,
+  "price": 90.15,
+  "market_cap": 26106304512,
   "revenue_ttm": 4993050000.0,
   "net_income_ttm": 3255075000.0,
   "ocf_ttm": 2000208000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 261108953,
   "beta": 1.0,
   "roe": 28.65,
-  "analyst_growth_estimate": 21.29,
-  "forward_eps": 6.41068,
+  "analyst_growth_estimate": 19.45,
+  "forward_eps": 6.34689,
   "dividend_yield": 110.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-04T12:55:44Z"
+  "last_updated": "2026-12-05T00:39:46Z"
 }

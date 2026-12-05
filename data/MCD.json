@@ -1,8 +1,8 @@
 {
   "ticker": "MCD",
   "name": "McDonald's Corporation",
-  "price": 281.0,
-  "market_cap": 198325518336,
+  "price": 284.64,
+  "market_cap": 200894578688,
   "revenue_ttm": 27781000000.0,
   "net_income_ttm": 8995000000.0,
   "ocf_ttm": 10947000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 705784744,
   "beta": 0.8,
   "roe": 0.0,
-  "analyst_growth_estimate": 5.44,
+  "analyst_growth_estimate": 5.56,
   "forward_eps": 13.64071,
   "dividend_yield": 275.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-04T12:55:00Z"
+  "last_updated": "2026-12-05T00:37:47Z"
 }

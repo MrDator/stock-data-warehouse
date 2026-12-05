@@ -1,8 +1,8 @@
 {
   "ticker": "INTC",
   "name": "Intel Corporation",
-  "price": 63.06,
-  "market_cap": 335163883520,
+  "price": 58.51,
+  "market_cap": 310980640768,
   "revenue_ttm": 59892000000.0,
   "net_income_ttm": -12032000000.0,
   "ocf_ttm": 17472000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-04T12:54:20Z"
+  "last_updated": "2026-12-05T00:38:31Z"
 }

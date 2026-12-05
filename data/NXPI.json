@@ -1,8 +1,8 @@
 {
   "ticker": "NXPI",
   "name": "NXP Semiconductors N.V.",
-  "price": 286.82,
-  "market_cap": 72293842944,
+  "price": 268.6,
+  "market_cap": 67701436416,
   "revenue_ttm": 13798000000.0,
   "net_income_ttm": 3228000000.0,
   "ocf_ttm": 3800000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 252052988,
   "beta": 1.84,
   "roe": 28.67,
-  "analyst_growth_estimate": 19.12,
-  "forward_eps": 18.356,
+  "analyst_growth_estimate": 17.91,
+  "forward_eps": 18.34022,
   "dividend_yield": 141.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-04T12:51:07Z"
+  "last_updated": "2026-12-05T00:39:54Z"
 }

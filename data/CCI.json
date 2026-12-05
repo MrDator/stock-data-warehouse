@@ -1,8 +1,8 @@
 {
   "ticker": "CCI",
   "name": "Crown Castle Inc.",
-  "price": 82.8,
-  "market_cap": 35229843456,
+  "price": 85.9,
+  "market_cap": 36548833280,
   "revenue_ttm": 4084000000.0,
   "net_income_ttm": 822000000.0,
   "ocf_ttm": 1966000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 425481189,
   "beta": 0.91,
   "roe": 0.0,
-  "analyst_growth_estimate": 1.22,
+  "analyst_growth_estimate": 1.25,
   "forward_eps": 2.94632,
   "dividend_yield": 513.0,
   "sector_type": "REIT",
   "currency_code": "USD",
-  "last_updated": "2026-12-04T12:53:21Z"
+  "last_updated": "2026-12-05T00:41:14Z"
 }

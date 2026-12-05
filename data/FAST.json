@@ -1,8 +1,8 @@
 {
   "ticker": "FAST",
   "name": "Fastenal Company",
-  "price": 53.61,
-  "market_cap": 61506834432,
+  "price": 54.33,
+  "market_cap": 62332891136,
   "revenue_ttm": 9079300000.0,
   "net_income_ttm": 1418200000.0,
   "ocf_ttm": 1433800000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1147301488,
   "beta": 0.65,
   "roe": 35.26,
-  "analyst_growth_estimate": 9.8,
-  "forward_eps": 1.41519,
+  "analyst_growth_estimate": 10.02,
+  "forward_eps": 1.4163,
   "dividend_yield": 194.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-04T12:54:29Z"
+  "last_updated": "2026-12-05T00:38:50Z"
 }
