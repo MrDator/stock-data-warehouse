@@ -1,8 +1,8 @@
 {
   "ticker": "LPLA",
   "name": "LPL Financial Holdings Inc.",
-  "price": 267.45,
-  "market_cap": 20825909248,
+  "price": 264.21,
+  "market_cap": 20573614080,
   "revenue_ttm": 20231827000.0,
   "net_income_ttm": 1392945000.0,
   "ocf_ttm": 1774509000.0,
@@ -16,9 +16,9 @@
   "beta": 0.54,
   "roe": 25.66,
   "analyst_growth_estimate": 15.0,
-  "forward_eps": 29.32498,
-  "dividend_yield": 44.0,
+  "forward_eps": 29.3022,
+  "dividend_yield": 45.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-08T01:13:34Z"
+  "last_updated": "2026-12-08T17:40:34Z"
 }

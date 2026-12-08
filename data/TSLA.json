@@ -1,8 +1,8 @@
 {
   "ticker": "TSLA",
   "name": "Tesla, Inc.",
-  "price": 368.12,
-  "market_cap": 1455089254400,
+  "price": 356.4999,
+  "market_cap": 1409157824512,
   "revenue_ttm": 103570000000.0,
   "net_income_ttm": 3218000000.0,
   "ocf_ttm": 18710000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 3952757946,
   "beta": 1.35,
   "roe": 3.84,
-  "analyst_growth_estimate": 9.66,
+  "analyst_growth_estimate": 9.36,
   "forward_eps": 2.15922,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-08T01:15:24Z"
+  "last_updated": "2026-12-08T17:41:05Z"
 }

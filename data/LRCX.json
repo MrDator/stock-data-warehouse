@@ -1,8 +1,8 @@
 {
   "ticker": "LRCX",
   "name": "Lam Research Corporation",
-  "price": 190.42,
-  "market_cap": 237867122688,
+  "price": 186.995,
+  "market_cap": 233588719616,
   "revenue_ttm": 26127935000.0,
   "net_income_ttm": 8449874000.0,
   "ocf_ttm": 7576345000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1249171000,
   "beta": 1.6,
   "roe": 70.12,
-  "analyst_growth_estimate": 16.03,
+  "analyst_growth_estimate": 15.74,
   "forward_eps": 12.2511,
-  "dividend_yield": 67.0,
+  "dividend_yield": 69.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-08T01:15:06Z"
+  "last_updated": "2026-12-08T17:42:21Z"
 }

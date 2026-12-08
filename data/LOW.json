@@ -1,8 +1,8 @@
 {
   "ticker": "LOW",
   "name": "Lowe's Companies, Inc.",
-  "price": 233.35,
-  "market_cap": 130920538112,
+  "price": 229.405,
+  "market_cap": 128707198976,
   "revenue_ttm": 88831000000.0,
   "net_income_ttm": 6643000000.0,
   "ocf_ttm": 9263000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 561047916,
   "beta": 0.76,
   "roe": 0.0,
-  "analyst_growth_estimate": 0.62,
+  "analyst_growth_estimate": 0.61,
   "forward_eps": 12.73225,
-  "dividend_yield": 209.0,
+  "dividend_yield": 214.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-08T01:16:56Z"
+  "last_updated": "2026-12-08T17:41:45Z"
 }

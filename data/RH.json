@@ -1,8 +1,8 @@
 {
   "ticker": "RH",
   "name": "RH",
-  "price": 90.39,
-  "market_cap": 1711368320,
+  "price": 88.2676,
+  "market_cap": 1671184640,
   "revenue_ttm": 3448911000.0,
   "net_income_ttm": 111510000.0,
   "ocf_ttm": 425640000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 18933159,
   "beta": 1.98,
   "roe": 280.72,
-  "analyst_growth_estimate": 5.14,
-  "forward_eps": 8.45253,
+  "analyst_growth_estimate": 5.01,
+  "forward_eps": 8.3228,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-08T01:16:53Z"
+  "last_updated": "2026-12-08T17:41:21Z"
 }
