@@ -1,10 +1,10 @@
 {
   "ticker": "CRWD",
   "name": "CrowdStrike Holdings, Inc.",
-  "price": 267.31,
-  "market_cap": 275488768000,
-  "revenue_ttm": 4161901000.0,
-  "net_income_ttm": 92457000.0,
+  "price": 245.47,
+  "market_cap": 252980527104,
+  "revenue_ttm": 5396145000.0,
+  "net_income_ttm": 58460000.0,
   "ocf_ttm": 2016615000.0,
   "capex_ttm": 494012000.0,
   "sbc_ttm": 1244004000.0,
@@ -16,9 +16,9 @@
   "beta": 1.17,
   "roe": 2.33,
   "analyst_growth_estimate": 28.3,
-  "forward_eps": 1.65851,
+  "forward_eps": 1.65929,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-07T06:04:47Z"
+  "last_updated": "2026-12-08T01:15:21Z"
 }

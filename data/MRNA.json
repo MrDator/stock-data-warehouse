@@ -1,9 +1,9 @@
 {
   "ticker": "MRNA",
   "name": "Moderna, Inc.",
-  "price": 253.34,
-  "market_cap": 102506676224,
-  "revenue_ttm": 2520000000.0,
+  "price": 258.39,
+  "market_cap": 104550014976,
+  "revenue_ttm": 4122000000.0,
   "net_income_ttm": -2789000000.0,
   "ocf_ttm": -1785000000.0,
   "capex_ttm": 259000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "BioTech",
   "currency_code": "USD",
-  "last_updated": "2026-12-07T06:01:31Z"
+  "last_updated": "2026-12-08T01:16:06Z"
 }

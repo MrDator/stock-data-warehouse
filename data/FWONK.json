@@ -1,9 +1,9 @@
 {
   "ticker": "FWONK",
   "name": "Liberty Media Corporation - Ser",
-  "price": 110.75,
-  "market_cap": 28194945024,
-  "revenue_ttm": 4480000000.0,
+  "price": 111.0,
+  "market_cap": 28258588672,
+  "revenue_ttm": 4349000000.0,
   "net_income_ttm": 310000000.0,
   "ocf_ttm": 1112000000.0,
   "capex_ttm": 171000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 229911587,
   "beta": 0.62,
   "roe": 4.11,
-  "analyst_growth_estimate": 12.45,
+  "analyst_growth_estimate": 12.48,
   "forward_eps": 1.9234,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-07T06:01:46Z"
+  "last_updated": "2026-12-08T01:14:49Z"
 }

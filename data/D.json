@@ -1,9 +1,9 @@
 {
   "ticker": "D",
   "name": "Dominion Energy, Inc.",
-  "price": 69.17,
-  "market_cap": 60839583744,
-  "revenue_ttm": 19209000000.0,
+  "price": 68.82,
+  "market_cap": 60531736576,
+  "revenue_ttm": 19349000000.0,
   "net_income_ttm": 2688000000.0,
   "ocf_ttm": 5675000000.0,
   "capex_ttm": 11962000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 386.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-07T06:01:56Z"
+  "last_updated": "2026-12-08T01:15:27Z"
 }

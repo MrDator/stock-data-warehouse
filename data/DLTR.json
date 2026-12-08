@@ -1,9 +1,9 @@
 {
   "ticker": "DLTR",
   "name": "Dollar Tree, Inc.",
-  "price": 152.82,
-  "market_cap": 28412221440,
-  "revenue_ttm": 20068700000.0,
+  "price": 150.17,
+  "market_cap": 27919534080,
+  "revenue_ttm": 20049400000.0,
   "net_income_ttm": 1612500000.0,
   "ocf_ttm": 3117000000.0,
   "capex_ttm": 1139900000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 185919516,
   "beta": 0.64,
   "roe": 46.32,
-  "analyst_growth_estimate": 7.09,
+  "analyst_growth_estimate": 6.97,
   "forward_eps": 7.99495,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-07T06:05:46Z"
+  "last_updated": "2026-12-08T01:14:51Z"
 }

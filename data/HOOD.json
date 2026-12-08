@@ -1,9 +1,9 @@
 {
   "ticker": "HOOD",
   "name": "Robinhood Markets, Inc.",
-  "price": 69.06,
-  "market_cap": 62187925504,
-  "revenue_ttm": 5082000000.0,
+  "price": 69.09,
+  "market_cap": 62214938624,
+  "revenue_ttm": 4616000000.0,
   "net_income_ttm": 1984000000.0,
   "ocf_ttm": 3046000000.0,
   "capex_ttm": 76000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-07T06:03:10Z"
+  "last_updated": "2026-12-08T01:14:48Z"
 }

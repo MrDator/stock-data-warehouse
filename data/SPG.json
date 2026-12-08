@@ -1,9 +1,9 @@
 {
   "ticker": "SPG",
   "name": "Simon Property Group, Inc.",
-  "price": 232.59,
-  "market_cap": 88043266048,
-  "revenue_ttm": 7153709000.0,
+  "price": 230.74,
+  "market_cap": 87342981120,
+  "revenue_ttm": 6771964000.0,
   "net_income_ttm": 4513272000.0,
   "ocf_ttm": 4304359000.0,
   "capex_ttm": 949862000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 396.0,
   "sector_type": "REIT",
   "currency_code": "USD",
-  "last_updated": "2026-12-07T06:02:49Z"
+  "last_updated": "2026-12-08T01:13:22Z"
 }

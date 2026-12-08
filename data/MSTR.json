@@ -1,9 +1,9 @@
 {
   "ticker": "MSTR",
   "name": "Strategy Inc",
-  "price": 64.4,
-  "market_cap": 27415916544,
-  "revenue_ttm": 495083000.0,
+  "price": 65.07,
+  "market_cap": 27701143552,
+  "revenue_ttm": 433549000.0,
   "net_income_ttm": -13665978000.0,
   "ocf_ttm": -7362000.0,
   "capex_ttm": 17358094000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-07T06:02:39Z"
+  "last_updated": "2026-12-08T01:12:56Z"
 }

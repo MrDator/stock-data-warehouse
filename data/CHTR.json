@@ -1,9 +1,9 @@
 {
   "ticker": "CHTR",
   "name": "Charter Communications, Inc.",
-  "price": 150.29,
-  "market_cap": 26909657088,
-  "revenue_ttm": 55646000000.0,
+  "price": 160.02,
+  "market_cap": 28651829248,
+  "revenue_ttm": 51851000000.0,
   "net_income_ttm": 1390000000.0,
   "ocf_ttm": 16017000000.0,
   "capex_ttm": 12088000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 114454220,
   "beta": 0.6,
   "roe": 7.02,
-  "analyst_growth_estimate": 14.71,
+  "analyst_growth_estimate": 15.67,
   "forward_eps": 45.59485,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-07T06:05:14Z"
+  "last_updated": "2026-12-08T01:16:44Z"
 }
