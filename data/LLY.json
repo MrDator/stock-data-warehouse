@@ -1,8 +1,8 @@
 {
   "ticker": "LLY",
   "name": "Eli Lilly and Company",
-  "price": 1432.86,
-  "market_cap": 1276312944640,
+  "price": 1424.1,
+  "market_cap": 1268509966336,
   "revenue_ttm": 86462000000.0,
   "net_income_ttm": 27579700000.0,
   "ocf_ttm": 30644600000.0,
@@ -16,9 +16,9 @@
   "beta": 1.2,
   "roe": 86.02,
   "analyst_growth_estimate": 30.0,
-  "forward_eps": 50.89782,
+  "forward_eps": 50.9492,
   "dividend_yield": 48.0,
   "sector_type": "BioTech",
   "currency_code": "USD",
-  "last_updated": "2026-12-08T17:41:43Z"
+  "last_updated": "2026-12-09T03:12:30Z"
 }

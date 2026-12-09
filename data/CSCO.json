@@ -1,8 +1,8 @@
 {
   "ticker": "CSCO",
   "name": "Cisco Systems, Inc.",
-  "price": 118.71,
-  "market_cap": 468008009728,
+  "price": 117.01,
+  "market_cap": 461305872384,
   "revenue_ttm": 66959000000.0,
   "net_income_ttm": 14959000000.0,
   "ocf_ttm": 15322000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 3942448184,
   "beta": 1.01,
   "roe": 30.38,
-  "analyst_growth_estimate": 7.54,
+  "analyst_growth_estimate": 7.41,
   "forward_eps": 6.05685,
   "dividend_yield": 152.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-08T17:39:30Z"
+  "last_updated": "2026-12-09T03:14:31Z"
 }
