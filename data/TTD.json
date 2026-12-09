@@ -1,8 +1,8 @@
 {
   "ticker": "TTD",
   "name": "The Trade Desk, Inc.",
-  "price": 15.35,
-  "market_cap": 7258828288,
+  "price": 15.475,
+  "market_cap": 7317939200,
   "revenue_ttm": 2986670000.0,
   "net_income_ttm": 329391000.0,
   "ocf_ttm": 1115257000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 429792121,
   "beta": 0.95,
   "roe": 12.42,
-  "analyst_growth_estimate": 3.73,
+  "analyst_growth_estimate": 3.76,
   "forward_eps": 1.1912,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T03:12:09Z"
+  "last_updated": "2026-12-09T19:57:32Z"
 }

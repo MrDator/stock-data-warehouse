@@ -1,8 +1,8 @@
 {
   "ticker": "OXY",
   "name": "Occidental Petroleum Corporatio",
-  "price": 54.42,
-  "market_cap": 54414270464,
+  "price": 54.2201,
+  "market_cap": 54214393856,
   "revenue_ttm": 21359000000.0,
   "net_income_ttm": 8230000000.0,
   "ocf_ttm": 11858000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.8,
   "roe": 13.18,
   "analyst_growth_estimate": 10.0,
-  "forward_eps": 5.33755,
+  "forward_eps": 5.35955,
   "dividend_yield": 205.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T03:11:31Z"
+  "last_updated": "2026-12-09T19:57:54Z"
 }

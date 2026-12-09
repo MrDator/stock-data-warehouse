@@ -1,8 +1,8 @@
 {
   "ticker": "AZN",
   "name": "AstraZeneca PLC",
-  "price": 188.16,
-  "market_cap": 291821977600,
+  "price": 187.955,
+  "market_cap": 291504062464,
   "revenue_ttm": 62384000000.0,
   "net_income_ttm": 11030000000.0,
   "ocf_ttm": 13232000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 169.0,
   "sector_type": "BioTech",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T03:15:38Z"
+  "last_updated": "2026-12-09T20:00:33Z"
 }

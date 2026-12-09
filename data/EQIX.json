@@ -1,8 +1,8 @@
 {
   "ticker": "EQIX",
   "name": "Equinix, Inc.",
-  "price": 993.56,
-  "market_cap": 98350833664,
+  "price": 1006.01,
+  "market_cap": 99583238144,
   "revenue_ttm": 10060000000.0,
   "net_income_ttm": 1648000000.0,
   "ocf_ttm": 4171000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.96,
   "roe": 11.45,
   "analyst_growth_estimate": 10.0,
-  "forward_eps": 20.695,
+  "forward_eps": 20.36833,
   "dividend_yield": 205.0,
   "sector_type": "REIT",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T03:11:40Z"
+  "last_updated": "2026-12-09T19:56:35Z"
 }
