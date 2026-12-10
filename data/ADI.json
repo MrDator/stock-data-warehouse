@@ -1,8 +1,8 @@
 {
   "ticker": "ADI",
   "name": "Analog Devices, Inc.",
-  "price": 340.3675,
-  "market_cap": 164281335808,
+  "price": 345.51,
+  "market_cap": 166769541120,
   "revenue_ttm": 13881744000.0,
   "net_income_ttm": 4135004000.0,
   "ocf_ttm": 5545325000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 482676413,
   "beta": 1.3,
   "roe": 14.76,
-  "analyst_growth_estimate": 23.54,
-  "forward_eps": 19.80261,
+  "analyst_growth_estimate": 24.0,
+  "forward_eps": 19.82964,
   "dividend_yield": 130.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T19:57:10Z"
+  "last_updated": "2026-12-10T12:51:35Z"
 }

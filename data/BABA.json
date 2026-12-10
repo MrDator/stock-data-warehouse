@@ -1,17 +1,17 @@
 {
   "ticker": "BABA",
   "name": "Alibaba Group Holding Limited",
-  "price": 87.12,
-  "market_cap": 216887001088,
-  "revenue_ttm": 154672380467.1931,
-  "net_income_ttm": 17548210191.941746,
-  "ocf_ttm": 12597881298.790813,
+  "price": 87.55,
+  "market_cap": 217957498880,
+  "revenue_ttm": 154962620470.17142,
+  "net_income_ttm": 17581139099.888912,
+  "ocf_ttm": 12621521001.591257,
   "capex_ttm": 0.0,
   "sbc_ttm": 0.0,
   "buyback_ttm": 0.0,
-  "total_debt": 40037908868.87727,
-  "cash_and_equivalents": 64016691889.30011,
-  "book_value_ttm": 176054630725.66266,
+  "total_debt": 40113039301.04783,
+  "cash_and_equivalents": 64136818086.28816,
+  "book_value_ttm": 176384994145.37485,
   "shares_outstanding": 2489520139,
   "beta": 0.8,
   "roe": 9.7,
@@ -20,5 +20,5 @@
   "dividend_yield": 121.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T20:00:25Z"
+  "last_updated": "2026-12-10T12:54:24Z"
 }

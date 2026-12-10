@@ -1,8 +1,8 @@
 {
   "ticker": "LULU",
   "name": "lululemon athletica inc.",
-  "price": 97.41,
-  "market_cap": 11282609152,
+  "price": 99.64,
+  "market_cap": 10752907264,
   "revenue_ttm": 11093955000.0,
   "net_income_ttm": 1417977000.0,
   "ocf_ttm": 1982033000.0,
@@ -12,13 +12,13 @@
   "total_debt": 2141127000.0,
   "cash_and_equivalents": 1389737000.0,
   "book_value_ttm": 4791174000.0,
-  "shares_outstanding": 105594064,
-  "beta": 1.0,
+  "shares_outstanding": 102801615,
+  "beta": 0.84,
   "roe": 28.26,
-  "analyst_growth_estimate": 13.47,
-  "forward_eps": 7.91114,
+  "analyst_growth_estimate": 14.17,
+  "forward_eps": 7.80014,
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T19:57:29Z"
+  "last_updated": "2026-12-10T12:53:25Z"
 }

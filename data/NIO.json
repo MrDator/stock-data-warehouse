@@ -1,17 +1,17 @@
 {
   "ticker": "NIO",
   "name": "NIO Inc.",
-  "price": 2.2869,
-  "market_cap": 5730210304,
-  "revenue_ttm": 15380870855.122192,
-  "net_income_ttm": -712613164.7162828,
+  "price": 2.31,
+  "market_cap": 5788090880,
+  "revenue_ttm": 15409732788.903233,
+  "net_income_ttm": -713950370.7929263,
   "ocf_ttm": 0.0,
   "capex_ttm": 0.0,
   "sbc_ttm": 0.0,
   "buyback_ttm": 0.0,
-  "total_debt": 4344677025.427411,
-  "cash_and_equivalents": 6456240728.809242,
-  "book_value_ttm": 608945294.3556242,
+  "total_debt": 4352829735.491037,
+  "cash_and_equivalents": 6468355751.0433235,
+  "book_value_ttm": 610087969.4959017,
   "shares_outstanding": 2357167022,
   "beta": 0.91,
   "roe": -9.58,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T19:56:51Z"
+  "last_updated": "2026-12-10T12:54:12Z"
 }

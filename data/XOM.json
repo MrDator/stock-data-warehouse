@@ -1,8 +1,8 @@
 {
   "ticker": "XOM",
   "name": "ExxonMobil Holdings Corporation",
-  "price": 162.23,
-  "market_cap": 661772238848,
+  "price": 163.31,
+  "market_cap": 666177830912,
   "revenue_ttm": 388232000000.0,
   "net_income_ttm": 40622000000.0,
   "ocf_ttm": 70589000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.8,
   "roe": 15.53,
   "analyst_growth_estimate": 10.0,
-  "forward_eps": 12.48524,
-  "dividend_yield": 264.0,
+  "forward_eps": 12.36179,
+  "dividend_yield": 263.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T19:57:05Z"
+  "last_updated": "2026-12-10T12:55:26Z"
 }

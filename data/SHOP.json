@@ -1,8 +1,8 @@
 {
   "ticker": "SHOP",
   "name": "Shopify Inc.",
-  "price": 154.55,
-  "market_cap": 198831980544,
+  "price": 154.08,
+  "market_cap": 198227312640,
   "revenue_ttm": 14167000000.0,
   "net_income_ttm": 2126000000.0,
   "ocf_ttm": 2682000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1208456928,
   "beta": 2.5,
   "roe": 16.83,
-  "analyst_growth_estimate": 31.27,
+  "analyst_growth_estimate": 31.36,
   "forward_eps": 2.46587,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-09T19:57:01Z"
+  "last_updated": "2026-12-10T12:52:19Z"
 }
