@@ -1,8 +1,8 @@
 {
   "ticker": "MA",
   "name": "Mastercard Incorporated",
-  "price": 676.7,
-  "market_cap": 589524893696,
+  "price": 663.34,
+  "market_cap": 577886027776,
   "revenue_ttm": 36288000000.0,
   "net_income_ttm": 16958000000.0,
   "ocf_ttm": 16861000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.75,
   "roe": 231.37,
   "analyst_growth_estimate": 15.0,
-  "forward_eps": 23.16095,
-  "dividend_yield": 59.0,
+  "forward_eps": 23.20163,
+  "dividend_yield": 60.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-10T12:51:10Z"
+  "last_updated": "2026-12-11T08:51:05Z"
 }

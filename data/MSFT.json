@@ -1,8 +1,8 @@
 {
   "ticker": "MSFT",
   "name": "Microsoft Corporation",
-  "price": 457.89,
-  "market_cap": 3400380186624,
+  "price": 441.6,
+  "market_cap": 3279407546368,
   "revenue_ttm": 346445000000.0,
   "net_income_ttm": 142631000000.0,
   "ocf_ttm": 195878000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 7426194552,
   "beta": 1.06,
   "roe": 34.22,
-  "analyst_growth_estimate": 16.71,
-  "forward_eps": 24.22781,
-  "dividend_yield": 82.0,
+  "analyst_growth_estimate": 15.9,
+  "forward_eps": 24.20376,
+  "dividend_yield": 89.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-10T12:51:23Z"
+  "last_updated": "2026-12-11T08:51:23Z"
 }

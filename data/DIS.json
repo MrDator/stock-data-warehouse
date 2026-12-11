@@ -1,8 +1,8 @@
 {
   "ticker": "DIS",
   "name": "Walt Disney Company (The)",
-  "price": 133.17,
-  "market_cap": 227458318336,
+  "price": 132.41,
+  "market_cap": 226160214016,
   "revenue_ttm": 102344000000.0,
   "net_income_ttm": 9899000000.0,
   "ocf_ttm": 19270000000.0,
@@ -16,9 +16,9 @@
   "beta": 1.35,
   "roe": 9.13,
   "analyst_growth_estimate": 20.0,
-  "forward_eps": 8.57469,
-  "dividend_yield": 150.0,
+  "forward_eps": 8.5822,
+  "dividend_yield": 151.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-10T12:51:47Z"
+  "last_updated": "2026-12-11T08:52:54Z"
 }

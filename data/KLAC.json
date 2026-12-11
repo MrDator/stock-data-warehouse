@@ -1,8 +1,8 @@
 {
   "ticker": "KLAC",
   "name": "KLA Corporation",
-  "price": 143.6,
-  "market_cap": 187105411072,
+  "price": 136.25,
+  "market_cap": 177528635392,
   "revenue_ttm": 14505795000.0,
   "net_income_ttm": 5258319000.0,
   "ocf_ttm": 4512427000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1302962435,
   "beta": 1.51,
   "roe": 91.38,
-  "analyst_growth_estimate": 17.51,
+  "analyst_growth_estimate": 17.29,
   "forward_eps": 7.11015,
-  "dividend_yield": 66.0,
+  "dividend_yield": 68.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-10T12:53:09Z"
+  "last_updated": "2026-12-11T08:54:01Z"
 }

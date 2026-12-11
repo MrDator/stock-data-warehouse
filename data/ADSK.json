@@ -1,8 +1,8 @@
 {
   "ticker": "ADSK",
   "name": "Autodesk, Inc.",
-  "price": 237.44,
-  "market_cap": 49387520000,
+  "price": 230.95,
+  "market_cap": 48037601280,
   "revenue_ttm": 7357000000.0,
   "net_income_ttm": 1642000000.0,
   "ocf_ttm": 2896000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 208000000,
   "beta": 1.24,
   "roe": 55.48,
-  "analyst_growth_estimate": 8.94,
-  "forward_eps": 14.2001,
+  "analyst_growth_estimate": 7.95,
+  "forward_eps": 14.26487,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-10T12:54:47Z"
+  "last_updated": "2026-12-11T08:52:25Z"
 }
