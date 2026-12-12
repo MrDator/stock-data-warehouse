@@ -1,8 +1,8 @@
 {
   "ticker": "WFC",
   "name": "Wells Fargo & Company",
-  "price": 76.81,
-  "market_cap": 230572113920,
+  "price": 75.61,
+  "market_cap": 226969911296,
   "revenue_ttm": 87230000000.0,
   "net_income_ttm": 22972000000.0,
   "ocf_ttm": 28906000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 3001850317,
   "beta": 0.92,
   "roe": 12.91,
-  "analyst_growth_estimate": 10.46,
+  "analyst_growth_estimate": 10.3,
   "forward_eps": 7.99021,
-  "dividend_yield": 260.0,
+  "dividend_yield": 265.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-11T08:52:02Z"
+  "last_updated": "2026-12-12T05:01:21Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "V",
   "name": "Visa Inc.",
-  "price": 430.51,
-  "market_cap": 802599469056,
+  "price": 429.4,
+  "market_cap": 800530038784,
   "revenue_ttm": 58543000000.0,
   "net_income_ttm": 23504000000.0,
   "ocf_ttm": 23728000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.77,
   "roe": 63.51,
   "analyst_growth_estimate": 15.0,
-  "forward_eps": 17.13258,
-  "dividend_yield": 72.0,
+  "forward_eps": 17.1404,
+  "dividend_yield": 73.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-11T08:51:35Z"
+  "last_updated": "2026-12-12T05:06:45Z"
 }

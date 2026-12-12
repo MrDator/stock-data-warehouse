@@ -1,8 +1,8 @@
 {
   "ticker": "CVX",
   "name": "Chevron Corporation",
-  "price": 210.08,
-  "market_cap": 409919356928,
+  "price": 198.47,
+  "market_cap": 387265298432,
   "revenue_ttm": 225779000000.0,
   "net_income_ttm": 26976000000.0,
   "ocf_ttm": 51950000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.8,
   "roe": 13.85,
   "analyst_growth_estimate": 10.0,
-  "forward_eps": 16.55706,
-  "dividend_yield": 339.0,
+  "forward_eps": 16.49704,
+  "dividend_yield": 359.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-11T08:51:55Z"
+  "last_updated": "2026-12-12T05:06:25Z"
 }
