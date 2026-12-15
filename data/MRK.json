@@ -1,8 +1,8 @@
 {
   "ticker": "MRK",
   "name": "Merck & Company, Inc.",
-  "price": 139.17,
-  "market_cap": 343088234496,
+  "price": 138.99,
+  "market_cap": 342644523008,
   "revenue_ttm": 67378000000.0,
   "net_income_ttm": 2453000000.0,
   "ocf_ttm": 18703000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 2465245688,
   "beta": 1.2,
   "roe": 5.06,
-  "analyst_growth_estimate": 13.37,
+  "analyst_growth_estimate": 13.35,
   "forward_eps": 8.96497,
   "dividend_yield": 253.0,
   "sector_type": "BioTech",
   "currency_code": "USD",
-  "last_updated": "2026-12-14T03:13:30Z"
+  "last_updated": "2026-12-15T00:24:57Z"
 }

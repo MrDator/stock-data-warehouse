@@ -1,8 +1,8 @@
 {
   "ticker": "C",
   "name": "Citigroup, Inc.",
-  "price": 107.68,
-  "market_cap": 178232426496,
+  "price": 106.32,
+  "market_cap": 175981346816,
   "revenue_ttm": 92937000000.0,
   "net_income_ttm": 19332000000.0,
   "ocf_ttm": 4380000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1655204519,
   "beta": 1.16,
   "roe": 9.35,
-  "analyst_growth_estimate": 2.08,
+  "analyst_growth_estimate": 2.06,
   "forward_eps": 13.15543,
   "dividend_yield": 249.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-14T03:14:09Z"
+  "last_updated": "2026-12-15T00:29:40Z"
 }

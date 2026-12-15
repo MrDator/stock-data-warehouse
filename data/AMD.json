@@ -1,8 +1,8 @@
 {
   "ticker": "AMD",
   "name": "Advanced Micro Devices, Inc.",
-  "price": 420.28,
-  "market_cap": 695590977536,
+  "price": 408.5,
+  "market_cap": 676094279680,
   "revenue_ttm": 45436000000.0,
   "net_income_ttm": 7619000000.0,
   "ocf_ttm": 9123000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1655065573,
   "beta": 1.6,
   "roe": 11.96,
-  "analyst_growth_estimate": 7.57,
+  "analyst_growth_estimate": 7.35,
   "forward_eps": 17.60615,
   "dividend_yield": 0.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-14T03:14:41Z"
+  "last_updated": "2026-12-15T00:25:43Z"
 }

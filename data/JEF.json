@@ -1,8 +1,8 @@
 {
   "ticker": "JEF",
   "name": "Jefferies Financial Group Inc.",
-  "price": 38.69,
-  "market_cap": 8885917696,
+  "price": 38.95,
+  "market_cap": 8945632256,
   "revenue_ttm": 11585833000.0,
   "net_income_ttm": 936650000.0,
   "ocf_ttm": 4413298000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 189090556,
   "beta": 1.51,
   "roe": 8.59,
-  "analyst_growth_estimate": 1.47,
-  "forward_eps": 4.52104,
+  "analyst_growth_estimate": 1.48,
+  "forward_eps": 4.55663,
   "dividend_yield": 414.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-14T03:10:50Z"
+  "last_updated": "2026-12-15T00:28:10Z"
 }
