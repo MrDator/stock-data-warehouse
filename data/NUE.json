@@ -1,8 +1,8 @@
 {
   "ticker": "NUE",
   "name": "Nucor Corporation",
-  "price": 244.86,
-  "market_cap": 55079829504,
+  "price": 240.9,
+  "market_cap": 54189051904,
   "revenue_ttm": 38829000000.0,
   "net_income_ttm": 3596000000.0,
   "ocf_ttm": 5321000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 224944177,
   "beta": 1.82,
   "roe": 17.58,
-  "analyst_growth_estimate": 4.4,
+  "analyst_growth_estimate": 4.44,
   "forward_eps": 24.19138,
-  "dividend_yield": 89.0,
+  "dividend_yield": 91.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-15T00:24:26Z"
+  "last_updated": "2026-12-16T01:55:46Z"
 }

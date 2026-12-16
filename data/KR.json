@@ -1,8 +1,8 @@
 {
   "ticker": "KR",
   "name": "Kroger Company (The)",
-  "price": 68.34,
-  "market_cap": 39842217984,
+  "price": 66.18,
+  "market_cap": 38576033792,
   "revenue_ttm": 149326000000.0,
   "net_income_ttm": 1085000000.0,
   "ocf_ttm": 6708000000.0,
@@ -12,13 +12,13 @@
   "total_debt": 24158000000.0,
   "cash_and_equivalents": 2736000000.0,
   "book_value_ttm": 5840000000.0,
-  "shares_outstanding": 583000000,
+  "shares_outstanding": 582895608,
   "beta": 0.8,
   "roe": 48.89,
   "analyst_growth_estimate": 20.0,
   "forward_eps": 5.50767,
-  "dividend_yield": 233.0,
+  "dividend_yield": 228.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-15T00:29:01Z"
+  "last_updated": "2026-12-16T01:56:29Z"
 }

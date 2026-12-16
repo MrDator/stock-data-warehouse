@@ -1,8 +1,8 @@
 {
   "ticker": "ABBV",
   "name": "AbbVie Inc.",
-  "price": 286.58,
-  "market_cap": 506563428352,
+  "price": 280.53,
+  "market_cap": 495869394944,
   "revenue_ttm": 66014000000.0,
   "net_income_ttm": 10342000000.0,
   "ocf_ttm": 20089000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1767616306,
   "beta": 1.2,
   "roe": 0.0,
-  "analyst_growth_estimate": 6.95,
+  "analyst_growth_estimate": 6.91,
   "forward_eps": 16.21775,
-  "dividend_yield": 238.0,
+  "dividend_yield": 241.0,
   "sector_type": "BioTech",
   "currency_code": "USD",
-  "last_updated": "2026-12-15T00:28:32Z"
+  "last_updated": "2026-12-16T01:57:29Z"
 }

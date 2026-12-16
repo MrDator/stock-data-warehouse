@@ -1,8 +1,8 @@
 {
   "ticker": "NKE",
   "name": "Nike, Inc.",
-  "price": 34.52,
-  "market_cap": 51272859648,
+  "price": 33.8,
+  "market_cap": 50203435008,
   "revenue_ttm": 45891000000.0,
   "net_income_ttm": 3093000000.0,
   "ocf_ttm": 2781000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1203921077,
   "beta": 1.03,
   "roe": 21.56,
-  "analyst_growth_estimate": 2.93,
+  "analyst_growth_estimate": 2.84,
   "forward_eps": 1.37011,
-  "dividend_yield": 480.0,
+  "dividend_yield": 475.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-15T00:25:01Z"
+  "last_updated": "2026-12-16T01:53:39Z"
 }
