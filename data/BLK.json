@@ -1,8 +1,8 @@
 {
   "ticker": "BLK",
   "name": "BlackRock, Inc.",
-  "price": 1067.91,
-  "market_cap": 164910317568,
+  "price": 1082.6,
+  "market_cap": 167178797056,
   "revenue_ttm": 28542000000.0,
   "net_income_ttm": 6912000000.0,
   "ocf_ttm": 5230000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 154423421,
   "beta": 1.36,
   "roe": 11.61,
-  "analyst_growth_estimate": 3.19,
+  "analyst_growth_estimate": 3.24,
   "forward_eps": 64.63462,
   "dividend_yield": 214.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T16:44:40Z"
+  "last_updated": "2026-12-16T23:44:48Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "SBUX",
   "name": "Starbucks Corporation",
-  "price": 101.59,
-  "market_cap": 115822747648,
+  "price": 100.61,
+  "market_cap": 114705457152,
   "revenue_ttm": 35555900000.0,
   "net_income_ttm": 2526600000.0,
   "ocf_ttm": 4988400000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1140100000,
   "beta": 0.98,
   "roe": 0.0,
-  "analyst_growth_estimate": 9.05,
+  "analyst_growth_estimate": 9.08,
   "forward_eps": 3.727,
   "dividend_yield": 241.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T16:44:52Z"
+  "last_updated": "2026-12-16T23:49:24Z"
 }

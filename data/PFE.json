@@ -1,8 +1,8 @@
 {
   "ticker": "PFE",
   "name": "Pfizer, Inc.",
-  "price": 25.7,
-  "market_cap": 146486247424,
+  "price": 25.5,
+  "market_cap": 145346265088,
   "revenue_ttm": 63624000000.0,
   "net_income_ttm": 4033000000.0,
   "ocf_ttm": 14173000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 5699853733,
   "beta": 1.2,
   "roe": 4.47,
-  "analyst_growth_estimate": 2.69,
+  "analyst_growth_estimate": 2.66,
   "forward_eps": 2.9443,
   "dividend_yield": 615.0,
   "sector_type": "BioTech",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T16:42:57Z"
+  "last_updated": "2026-12-16T23:48:13Z"
 }

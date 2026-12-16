@@ -1,8 +1,8 @@
 {
   "ticker": "WMT",
   "name": "Walmart Inc.",
-  "price": 120.22,
-  "market_cap": 951958503424,
+  "price": 119.43,
+  "market_cap": 945702895616,
   "revenue_ttm": 735840000000.0,
   "net_income_ttm": 22076000000.0,
   "ocf_ttm": 42923000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.51,
   "roe": 20.55,
   "analyst_growth_estimate": 20.0,
-  "forward_eps": 3.22668,
+  "forward_eps": 3.2283,
   "dividend_yield": 81.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T16:42:53Z"
+  "last_updated": "2026-12-16T23:46:00Z"
 }
