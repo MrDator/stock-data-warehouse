@@ -1,8 +1,8 @@
 {
   "ticker": "HPQ",
   "name": "HP Inc.",
-  "price": 27.34,
-  "market_cap": 24218142720,
+  "price": 27.935,
+  "market_cap": 24745201664,
   "revenue_ttm": 59162000000.0,
   "net_income_ttm": 2451000000.0,
   "ocf_ttm": 4668000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 885813597,
   "beta": 1.17,
   "roe": 2679.56,
-  "analyst_growth_estimate": 2.26,
-  "forward_eps": 3.5415,
+  "analyst_growth_estimate": 2.33,
+  "forward_eps": 3.52462,
   "dividend_yield": 451.0,
   "sector_type": "Hardware",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T01:56:51Z"
+  "last_updated": "2026-12-16T16:44:13Z"
 }

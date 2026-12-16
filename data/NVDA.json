@@ -1,8 +1,8 @@
 {
   "ticker": "NVDA",
   "name": "NVIDIA Corporation",
-  "price": 119.22,
-  "market_cap": 2861280002048,
+  "price": 119.075,
+  "market_cap": 2857800040448,
   "revenue_ttm": 302969000000.0,
   "net_income_ttm": 192879000000.0,
   "ocf_ttm": 134360000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 81.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T01:52:41Z"
+  "last_updated": "2026-12-16T16:43:10Z"
 }

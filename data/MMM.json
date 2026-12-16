@@ -1,8 +1,8 @@
 {
   "ticker": "MMM",
   "name": "3M Company",
-  "price": 178.25,
-  "market_cap": 92107046912,
+  "price": 177.665,
+  "market_cap": 91804753920,
   "revenue_ttm": 25247000000.0,
   "net_income_ttm": 3536000000.0,
   "ocf_ttm": 3629000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 172.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T01:56:12Z"
+  "last_updated": "2026-12-16T16:40:36Z"
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "DASH",
   "name": "DoorDash, Inc.",
-  "price": 167.88,
-  "market_cap": 73191710720,
+  "price": 165.8,
+  "market_cap": 72284954624,
   "revenue_ttm": 17061000000.0,
   "net_income_ttm": 1063000000.0,
   "ocf_ttm": 2953000000.0,
@@ -12,7 +12,7 @@
   "total_debt": 3298000000.0,
   "cash_and_equivalents": 5982000000.0,
   "book_value_ttm": 10717000000.0,
-  "shares_outstanding": 411998576,
+  "shares_outstanding": 411999036,
   "beta": 1.97,
   "roe": 10.48,
   "analyst_growth_estimate": 20.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T01:57:08Z"
+  "last_updated": "2026-12-16T16:42:15Z"
 }

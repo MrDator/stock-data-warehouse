@@ -1,8 +1,8 @@
 {
   "ticker": "KHC",
   "name": "The Kraft Heinz Company",
-  "price": 23.64,
-  "market_cap": 27985717248,
+  "price": 23.445,
+  "market_cap": 27754870784,
   "revenue_ttm": 24778000000.0,
   "net_income_ttm": -3467000000.0,
   "ocf_ttm": 4336000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.8,
   "roe": -8.95,
   "analyst_growth_estimate": -2.0,
-  "forward_eps": 2.04628,
+  "forward_eps": 2.03973,
   "dividend_yield": 656.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T01:53:22Z"
+  "last_updated": "2026-12-16T16:42:42Z"
 }

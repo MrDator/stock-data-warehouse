@@ -1,17 +1,17 @@
 {
   "ticker": "PDD",
   "name": "PDD Holdings Inc.",
-  "price": 87.45,
-  "market_cap": 124476014592,
-  "revenue_ttm": 67231380894.15133,
-  "net_income_ttm": 13762574040.382952,
-  "ocf_ttm": 16292395538.19082,
+  "price": 86.4,
+  "market_cap": 122981457920,
+  "revenue_ttm": 67294603179.34174,
+  "net_income_ttm": 13775515934.02493,
+  "ocf_ttm": 16307716396.746027,
   "capex_ttm": 0.0,
   "sbc_ttm": 0.0,
   "buyback_ttm": 0.0,
-  "total_debt": 712815771.4217544,
-  "cash_and_equivalents": 67908377822.183784,
-  "book_value_ttm": 70932774613.02156,
+  "total_debt": 713486081.0508248,
+  "cash_and_equivalents": 67972236734.08464,
+  "book_value_ttm": 70999477572.95322,
   "shares_outstanding": 1423396462,
   "beta": 0.8,
   "roe": 21.29,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-16T01:57:00Z"
+  "last_updated": "2026-12-16T16:45:10Z"
 }
