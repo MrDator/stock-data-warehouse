@@ -1,8 +1,8 @@
 {
   "ticker": "MS",
   "name": "Morgan Stanley",
-  "price": 161.36,
-  "market_cap": 252212756480,
+  "price": 167.8,
+  "market_cap": 262278758400,
   "revenue_ttm": 74841000000.0,
   "net_income_ttm": 20454000000.0,
   "ocf_ttm": -58279000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1563043865,
   "beta": 1.23,
   "roe": 18.04,
-  "analyst_growth_estimate": 10.0,
-  "forward_eps": 13.63812,
+  "analyst_growth_estimate": 10.32,
+  "forward_eps": 13.62301,
   "dividend_yield": 285.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-17T12:20:46Z"
+  "last_updated": "2026-12-17T21:45:40Z"
 }

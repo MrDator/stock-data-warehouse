@@ -1,17 +1,17 @@
 {
   "ticker": "ENB",
   "name": "Enbridge Inc",
-  "price": 45.53,
-  "market_cap": 101577433088,
-  "revenue_ttm": 41941555430.99928,
-  "net_income_ttm": 3621127511.0197697,
-  "ocf_ttm": 7628379453.751566,
-  "capex_ttm": 7937002207.413866,
+  "price": 46.19,
+  "market_cap": 103049887744,
+  "revenue_ttm": 52106053996.41317,
+  "net_income_ttm": 4169176758.9688196,
+  "ocf_ttm": 7633450355.567558,
+  "capex_ttm": 7942278263.639322,
   "sbc_ttm": 0.0,
   "buyback_ttm": 0.0,
-  "total_debt": 79081466719.2571,
-  "cash_and_equivalents": 3389314456.138894,
-  "book_value_ttm": 46758423117.643394,
+  "total_debt": 79134035466.73868,
+  "cash_and_equivalents": 3391567474.743278,
+  "book_value_ttm": 46789505390.63961,
   "shares_outstanding": 2231000000,
   "beta": 0.79,
   "roe": 9.85,
@@ -20,5 +20,5 @@
   "dividend_yield": 609.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-17T12:22:05Z"
+  "last_updated": "2026-12-17T21:49:23Z"
 }

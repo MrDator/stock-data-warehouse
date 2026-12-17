@@ -1,8 +1,8 @@
 {
   "ticker": "PSA",
   "name": "Public Storage",
-  "price": 323.04,
-  "market_cap": 60357910528,
+  "price": 323.3,
+  "market_cap": 60406489088,
   "revenue_ttm": 5032604000.0,
   "net_income_ttm": 1900234000.0,
   "ocf_ttm": 3005678000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 186843449,
   "beta": 0.85,
   "roe": 15.6,
-  "analyst_growth_estimate": 2.57,
+  "analyst_growth_estimate": 2.59,
   "forward_eps": 8.81884,
   "dividend_yield": 371.0,
   "sector_type": "REIT",
   "currency_code": "USD",
-  "last_updated": "2026-12-17T12:21:46Z"
+  "last_updated": "2026-12-17T21:49:40Z"
 }
