@@ -3,8 +3,8 @@
   "name": "Bank of America Corporation",
   "price": 46.11,
   "market_cap": 318168662016,
-  "revenue_ttm": 120450000000.0,
-  "net_income_ttm": 31377000000.0,
+  "revenue_ttm": 120155000000.0,
+  "net_income_ttm": 23045000000.0,
   "ocf_ttm": 59200000000.0,
   "capex_ttm": 0.0,
   "sbc_ttm": 4063000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 6900209006,
   "beta": 1.19,
   "roe": 10.73,
-  "analyst_growth_estimate": 4.73,
-  "forward_eps": 5.16727,
+  "analyst_growth_estimate": 4.78,
+  "forward_eps": 5.17201,
   "dividend_yield": 286.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-17T21:51:02Z"
+  "last_updated": "2026-12-18T03:54:04Z"
 }
