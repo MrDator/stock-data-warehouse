@@ -1,8 +1,8 @@
 {
   "ticker": "USB",
   "name": "U.S. Bancorp",
-  "price": 52.7315,
-  "market_cap": 82166685696,
+  "price": 52.4,
+  "market_cap": 81650139136,
   "revenue_ttm": 30231000000.0,
   "net_income_ttm": 8369000000.0,
   "ocf_ttm": 12799000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1558208825,
   "beta": 1.02,
   "roe": 12.84,
-  "analyst_growth_estimate": 0.65,
-  "forward_eps": 5.86242,
+  "analyst_growth_estimate": 0.64,
+  "forward_eps": 5.86992,
   "dividend_yield": 417.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-18T17:29:28Z"
+  "last_updated": "2026-12-18T21:38:05Z"
 }

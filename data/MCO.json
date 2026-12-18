@@ -1,8 +1,8 @@
 {
   "ticker": "MCO",
   "name": "Moody's Corporation",
-  "price": 474.64,
-  "market_cap": 81839366144,
+  "price": 471.27,
+  "market_cap": 81258291200,
   "revenue_ttm": 8176000000.0,
   "net_income_ttm": 2883000000.0,
   "ocf_ttm": 3329000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 172424082,
   "beta": 1.29,
   "roe": 76.74,
-  "analyst_growth_estimate": 8.58,
+  "analyst_growth_estimate": 8.52,
   "forward_eps": 18.59223,
   "dividend_yield": 88.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-18T17:32:38Z"
+  "last_updated": "2026-12-18T21:36:24Z"
 }

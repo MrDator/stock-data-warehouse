@@ -1,8 +1,8 @@
 {
   "ticker": "ORCL",
   "name": "Oracle Corporation",
-  "price": 120.37,
-  "market_cap": 377895256064,
+  "price": 120.46,
+  "market_cap": 378177781760,
   "revenue_ttm": 77808000000.0,
   "net_income_ttm": 12785000000.0,
   "ocf_ttm": 46940000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 3139447000,
   "beta": 1.6,
   "roe": 31.64,
-  "analyst_growth_estimate": 11.1,
+  "analyst_growth_estimate": 11.11,
   "forward_eps": 10.85351,
   "dividend_yield": 167.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-18T17:28:00Z"
+  "last_updated": "2026-12-18T21:37:19Z"
 }

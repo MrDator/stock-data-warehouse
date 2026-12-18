@@ -1,10 +1,10 @@
 {
   "ticker": "SNPS",
   "name": "Synopsys, Inc.",
-  "price": 481.805,
-  "market_cap": 91795890176,
-  "revenue_ttm": 9416465000.0,
-  "net_income_ttm": 1076559000.0,
+  "price": 480.88,
+  "market_cap": 91619655680,
+  "revenue_ttm": 9773958000.0,
+  "net_income_ttm": 627863000.0,
   "ocf_ttm": 2938341000.0,
   "capex_ttm": 190635000.0,
   "sbc_ttm": 950016000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-18T17:32:42Z"
+  "last_updated": "2026-12-18T21:36:57Z"
 }

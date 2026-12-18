@@ -1,8 +1,8 @@
 {
   "ticker": "COF",
   "name": "Capital One Financial Corporati",
-  "price": 172.01,
-  "market_cap": 103469719552,
+  "price": 170.95,
+  "market_cap": 102832095232,
   "revenue_ttm": 62818000000.0,
   "net_income_ttm": 10867000000.0,
   "ocf_ttm": 28010000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 601533153,
   "beta": 1.11,
   "roe": 9.39,
-  "analyst_growth_estimate": 7.48,
+  "analyst_growth_estimate": 7.43,
   "forward_eps": 23.87632,
   "dividend_yield": 189.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-18T17:27:17Z"
+  "last_updated": "2026-12-18T21:37:17Z"
 }
