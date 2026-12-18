@@ -1,8 +1,8 @@
 {
   "ticker": "CTAS",
   "name": "Cintas Corporation",
-  "price": 225.39,
-  "market_cap": 89496756224,
+  "price": 226.83,
+  "market_cap": 90100056064,
   "revenue_ttm": 8546639000.0,
   "net_income_ttm": 2060539000.0,
   "ocf_ttm": 2434130000.0,
@@ -12,13 +12,13 @@
   "total_debt": 2711374000.0,
   "cash_and_equivalents": 243599000.0,
   "book_value_ttm": 5204532000.0,
-  "shares_outstanding": 397075093,
+  "shares_outstanding": 397214000,
   "beta": 0.84,
   "roe": 41.38,
-  "analyst_growth_estimate": 14.72,
+  "analyst_growth_estimate": 14.81,
   "forward_eps": 6.16096,
   "dividend_yield": 92.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-18T11:59:32Z"
+  "last_updated": "2026-12-18T17:32:26Z"
 }

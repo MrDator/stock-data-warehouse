@@ -1,8 +1,8 @@
 {
   "ticker": "AVGO",
   "name": "Broadcom Inc.",
-  "price": 389.05,
-  "market_cap": 1857180663808,
+  "price": 393.105,
+  "market_cap": 1880605065216,
   "revenue_ttm": 106531000000.0,
   "net_income_ttm": 29747000000.0,
   "ocf_ttm": 40653000000.0,
@@ -12,7 +12,7 @@
   "total_debt": 59419000000.0,
   "cash_and_equivalents": 23975000000.0,
   "book_value_ttm": 99690000000.0,
-  "shares_outstanding": 4773629865,
+  "shares_outstanding": 4783976303,
   "beta": 1.35,
   "roe": 46.92,
   "analyst_growth_estimate": 30.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 74.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-18T11:57:07Z"
+  "last_updated": "2026-12-18T17:28:27Z"
 }
