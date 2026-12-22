@@ -3,15 +3,15 @@
   "name": "JD.com, Inc.",
   "price": 26.25,
   "market_cap": 35450626048,
-  "revenue_ttm": 197728759390.07452,
-  "net_income_ttm": 2392658193.820099,
-  "ocf_ttm": 6040114099.672935,
+  "revenue_ttm": 197392691545.03302,
+  "net_income_ttm": 2388591534.5966334,
+  "ocf_ttm": 6029848075.976921,
   "capex_ttm": 0.0,
   "sbc_ttm": 0.0,
   "buyback_ttm": 0.0,
-  "total_debt": 16508161710.897713,
-  "cash_and_equivalents": 30540629340.342598,
-  "book_value_ttm": 33579205185.262623,
+  "total_debt": 16480103767.536863,
+  "cash_and_equivalents": 30488721244.01771,
+  "book_value_ttm": 33522132601.792076,
   "shares_outstanding": 1350500000,
   "beta": 0.8,
   "roe": 6.95,
@@ -20,5 +20,5 @@
   "dividend_yield": 379.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-22T00:00:18Z"
+  "last_updated": "2026-12-22T06:32:10Z"
 }
