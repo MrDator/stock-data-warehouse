@@ -1,8 +1,8 @@
 {
   "ticker": "AMAT",
   "name": "Applied Materials, Inc.",
-  "price": 317.75,
-  "market_cap": 250109771776,
+  "price": 297.5553,
+  "market_cap": 234213965824,
   "revenue_ttm": 34446000000.0,
   "net_income_ttm": 7370000000.0,
   "ocf_ttm": 8396000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 787127571,
   "beta": 1.6,
   "roe": 43.37,
-  "analyst_growth_estimate": 14.15,
+  "analyst_growth_estimate": 13.63,
   "forward_eps": 24.79535,
   "dividend_yield": 65.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-22T06:33:28Z"
+  "last_updated": "2026-12-22T18:44:37Z"
 }

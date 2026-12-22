@@ -1,8 +1,8 @@
 {
   "ticker": "GS",
   "name": "Goldman Sachs Group, Inc. (The)",
-  "price": 820.7,
-  "market_cap": 236718276608,
+  "price": 809.85,
+  "market_cap": 233588752384,
   "revenue_ttm": 69698000000.0,
   "net_income_ttm": 15541000000.0,
   "ocf_ttm": -41283000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 288434583,
   "beta": 1.28,
   "roe": 17.71,
-  "analyst_growth_estimate": 2.79,
+  "analyst_growth_estimate": 2.73,
   "forward_eps": 74.18029,
   "dividend_yield": 246.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-22T06:32:20Z"
+  "last_updated": "2026-12-22T18:47:36Z"
 }

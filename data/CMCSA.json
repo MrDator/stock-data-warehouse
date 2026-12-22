@@ -1,8 +1,8 @@
 {
   "ticker": "CMCSA",
   "name": "Comcast Corporation",
-  "price": 26.23,
-  "market_cap": 93142892544,
+  "price": 26.605,
+  "market_cap": 94474518528,
   "revenue_ttm": 123005000000.0,
   "net_income_ttm": 11316000000.0,
   "ocf_ttm": 31727000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 3541561960,
   "beta": 0.66,
   "roe": 11.43,
-  "analyst_growth_estimate": 0.33,
+  "analyst_growth_estimate": 0.32,
   "forward_eps": 3.53336,
   "dividend_yield": 517.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-22T06:32:40Z"
+  "last_updated": "2026-12-22T18:46:01Z"
 }
