@@ -1,8 +1,8 @@
 {
   "ticker": "PEP",
   "name": "Pepsico, Inc.",
-  "price": 139.37,
-  "market_cap": 189925228544,
+  "price": 136.83,
+  "market_cap": 186463862784,
   "revenue_ttm": 98241000000.0,
   "net_income_ttm": 10896000000.0,
   "ocf_ttm": 14569000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1362741092,
   "beta": 0.8,
   "roe": 52.19,
-  "analyst_growth_estimate": 6.26,
+  "analyst_growth_estimate": 6.15,
   "forward_eps": 8.55469,
   "dividend_yield": 434.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-21T14:13:36Z"
+  "last_updated": "2026-12-22T00:04:18Z"
 }

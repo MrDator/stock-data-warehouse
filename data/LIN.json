@@ -1,8 +1,8 @@
 {
   "ticker": "LIN",
   "name": "Linde plc",
-  "price": 494.15,
-  "market_cap": 226856239104,
+  "price": 500.5,
+  "market_cap": 229771427840,
   "revenue_ttm": 36238000000.0,
   "net_income_ttm": 7007000000.0,
   "ocf_ttm": 10710000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 459083779,
   "beta": 0.66,
   "roe": 17.72,
-  "analyst_growth_estimate": 17.29,
+  "analyst_growth_estimate": 17.51,
   "forward_eps": 19.55705,
   "dividend_yield": 130.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-21T14:08:38Z"
+  "last_updated": "2026-12-22T00:00:13Z"
 }
