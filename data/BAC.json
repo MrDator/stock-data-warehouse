@@ -1,8 +1,8 @@
 {
   "ticker": "BAC",
   "name": "Bank of America Corporation",
-  "price": 46.53,
-  "market_cap": 321066729472,
+  "price": 46.89,
+  "market_cap": 323550806016,
   "revenue_ttm": 120155000000.0,
   "net_income_ttm": 23045000000.0,
   "ocf_ttm": 59200000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 6900209006,
   "beta": 1.19,
   "roe": 10.73,
-  "analyst_growth_estimate": 4.61,
+  "analyst_growth_estimate": 4.64,
   "forward_eps": 5.15118,
   "dividend_yield": 278.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-23T13:04:30Z"
+  "last_updated": "2026-12-23T22:35:06Z"
 }
