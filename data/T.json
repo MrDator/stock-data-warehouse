@@ -1,8 +1,8 @@
 {
   "ticker": "T",
   "name": "AT&T Inc.",
-  "price": 23.7501,
-  "market_cap": 159991922688,
+  "price": 23.95,
+  "market_cap": 161338540032,
   "revenue_ttm": 128852000000.0,
   "net_income_ttm": 13135000000.0,
   "ocf_ttm": 40235000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.8,
   "roe": 11.61,
   "analyst_growth_estimate": 20.0,
-  "forward_eps": 2.59426,
+  "forward_eps": 2.59449,
   "dividend_yield": 488.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-22T18:46:22Z"
+  "last_updated": "2026-12-23T04:41:39Z"
 }

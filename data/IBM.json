@@ -1,8 +1,8 @@
 {
   "ticker": "IBM",
   "name": "International Business Machines",
-  "price": 281.905,
-  "market_cap": 266434281472,
+  "price": 280.76,
+  "market_cap": 265352134656,
   "revenue_ttm": 69868000000.0,
   "net_income_ttm": 11170000000.0,
   "ocf_ttm": 15831000000.0,
@@ -17,8 +17,8 @@
   "roe": 34.77,
   "analyst_growth_estimate": 20.0,
   "forward_eps": 13.25881,
-  "dividend_yield": 250.0,
+  "dividend_yield": 240.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-22T18:45:00Z"
+  "last_updated": "2026-12-23T04:46:03Z"
 }

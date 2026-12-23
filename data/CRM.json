@@ -1,8 +1,8 @@
 {
   "ticker": "CRM",
   "name": "Salesforce, Inc.",
-  "price": 154.61,
-  "market_cap": 123069562880,
+  "price": 154.69,
+  "market_cap": 123133239296,
   "revenue_ttm": 45309000000.0,
   "net_income_ttm": 7576000000.0,
   "ocf_ttm": 15750000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 796000000,
   "beta": 1.27,
   "roe": 19.03,
-  "analyst_growth_estimate": 44.45,
+  "analyst_growth_estimate": 44.47,
   "forward_eps": 16.10329,
   "dividend_yield": 111.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-22T18:46:08Z"
+  "last_updated": "2026-12-23T04:46:12Z"
 }
