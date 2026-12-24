@@ -1,8 +1,8 @@
 {
   "ticker": "JNJ",
   "name": "Johnson & Johnson",
-  "price": 256.17,
-  "market_cap": 616680718336,
+  "price": 257.76,
+  "market_cap": 620508348416,
   "revenue_ttm": 99335000000.0,
   "net_income_ttm": 16095000000.0,
   "ocf_ttm": 26159000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 2407310266,
   "beta": 1.2,
   "roe": 20.02,
-  "analyst_growth_estimate": 5.38,
+  "analyst_growth_estimate": 5.42,
   "forward_eps": 11.2451,
   "dividend_yield": 212.0,
   "sector_type": "BioTech",
   "currency_code": "USD",
-  "last_updated": "2026-12-24T13:14:38Z"
+  "last_updated": "2026-12-24T22:32:04Z"
 }

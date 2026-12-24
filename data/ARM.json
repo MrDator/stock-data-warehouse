@@ -1,8 +1,8 @@
 {
   "ticker": "ARM",
   "name": "Arm Holdings plc",
-  "price": 187.6,
-  "market_cap": 200732000256,
+  "price": 184.79,
+  "market_cap": 197725290496,
   "revenue_ttm": 5464000000.0,
   "net_income_ttm": 936000000.0,
   "ocf_ttm": 1734000000.0,
@@ -13,12 +13,12 @@
   "cash_and_equivalents": 3621000000.0,
   "book_value_ttm": 9088000000.0,
   "shares_outstanding": 1070000000,
-  "beta": 1.6,
+  "beta": 2.5,
   "roe": 11.35,
-  "analyst_growth_estimate": 9.42,
-  "forward_eps": 3.09429,
+  "analyst_growth_estimate": 9.28,
+  "forward_eps": 3.09307,
   "dividend_yield": 0.0,
   "sector_type": "Semiconductor",
   "currency_code": "USD",
-  "last_updated": "2026-12-24T13:14:46Z"
+  "last_updated": "2026-12-24T22:30:33Z"
 }

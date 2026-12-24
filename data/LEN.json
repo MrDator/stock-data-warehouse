@@ -1,8 +1,8 @@
 {
   "ticker": "LEN",
   "name": "Lennar Corporation",
-  "price": 63.32,
-  "market_cap": 15063842816,
+  "price": 63.16,
+  "market_cap": 15025778688,
   "revenue_ttm": 31973076000.0,
   "net_income_ttm": 1308268000.0,
   "ocf_ttm": 937303000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 207876222,
   "beta": 1.38,
   "roe": 3.85,
-  "analyst_growth_estimate": 0.33,
-  "forward_eps": 7.08272,
+  "analyst_growth_estimate": 0.22,
+  "forward_eps": 5.06314,
   "dividend_yield": 303.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-24T13:13:14Z"
+  "last_updated": "2026-12-24T22:30:11Z"
 }
