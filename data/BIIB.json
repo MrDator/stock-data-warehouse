@@ -1,8 +1,8 @@
 {
   "ticker": "BIIB",
   "name": "Biogen Inc.",
-  "price": 304.43,
-  "market_cap": 45000908800,
+  "price": 305.685,
+  "market_cap": 45186424832,
   "revenue_ttm": 10297300000.0,
   "net_income_ttm": 347500000.0,
   "ocf_ttm": 2247100000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 147820223,
   "beta": 1.2,
   "roe": 1.87,
-  "analyst_growth_estimate": 31.76,
+  "analyst_growth_estimate": 31.89,
   "forward_eps": 16.25837,
   "dividend_yield": 0.0,
   "sector_type": "BioTech",
   "currency_code": "USD",
-  "last_updated": "2026-12-28T04:42:13Z"
+  "last_updated": "2026-12-28T15:30:23Z"
 }

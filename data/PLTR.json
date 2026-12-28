@@ -1,8 +1,8 @@
 {
   "ticker": "PLTR",
   "name": "Palantir Technologies Inc.",
-  "price": 208.16,
-  "market_cap": 501561032704,
+  "price": 206.445,
+  "market_cap": 497428758528,
   "revenue_ttm": 7288260000.0,
   "net_income_ttm": 3669105000.0,
   "ocf_ttm": 4097197000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 2306705341,
   "beta": 1.6,
   "roe": 40.91,
-  "analyst_growth_estimate": 30.0,
-  "forward_eps": 2.5449,
+  "analyst_growth_estimate": 45.0,
+  "forward_eps": 2.56615,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-28T04:44:13Z"
+  "last_updated": "2026-12-28T15:35:16Z"
 }

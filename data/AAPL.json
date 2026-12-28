@@ -1,8 +1,8 @@
 {
   "ticker": "AAPL",
   "name": "Apple Inc.",
-  "price": 345.67,
-  "market_cap": 5023339642880,
+  "price": 343.84,
+  "market_cap": 4996745658368,
   "revenue_ttm": 478834000000.0,
   "net_income_ttm": 132175000000.0,
   "ocf_ttm": 145097000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 14532182000,
   "beta": 1.07,
   "roe": 142.26,
-  "analyst_growth_estimate": 9.87,
+  "analyst_growth_estimate": 9.82,
   "forward_eps": 10.57294,
   "dividend_yield": 31.0,
   "sector_type": "Hardware",
   "currency_code": "USD",
-  "last_updated": "2026-12-28T04:40:24Z"
+  "last_updated": "2026-12-28T15:31:26Z"
 }
