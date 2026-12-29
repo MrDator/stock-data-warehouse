@@ -1,8 +1,8 @@
 {
   "ticker": "VZ",
   "name": "Verizon Communications Inc.",
-  "price": 51.22,
-  "market_cap": 212286324736,
+  "price": 51.45,
+  "market_cap": 213239578624,
   "revenue_ttm": 139387000000.0,
   "net_income_ttm": 16420000000.0,
   "ocf_ttm": 39050000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 4144598336,
   "beta": 0.8,
   "roe": 15.79,
-  "analyst_growth_estimate": 1.19,
-  "forward_eps": 5.3218,
+  "analyst_growth_estimate": 1.2,
+  "forward_eps": 5.31583,
   "dividend_yield": 551.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-29T14:33:20Z"
+  "last_updated": "2026-12-29T23:04:50Z"
 }

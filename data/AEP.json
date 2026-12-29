@@ -1,8 +1,8 @@
 {
   "ticker": "AEP",
   "name": "American Electric Power Company",
-  "price": 126.53,
-  "market_cap": 68898914304,
+  "price": 126.41,
+  "market_cap": 68833574912,
   "revenue_ttm": 23612000000.0,
   "net_income_ttm": 3356000000.0,
   "ocf_ttm": 7580200000.0,
@@ -16,9 +16,9 @@
   "beta": 0.8,
   "roe": 10.6,
   "analyst_growth_estimate": 5.14,
-  "forward_eps": 6.91245,
+  "forward_eps": 6.90916,
   "dividend_yield": 306.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-29T14:30:21Z"
+  "last_updated": "2026-12-29T23:06:21Z"
 }

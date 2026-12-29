@@ -1,8 +1,8 @@
 {
   "ticker": "SMCI",
   "name": "Super Micro Computer, Inc.",
-  "price": 26.9795,
-  "market_cap": 17785624576,
+  "price": 26.34,
+  "market_cap": 17364049920,
   "revenue_ttm": 53991114000.0,
   "net_income_ttm": 3656373000.0,
   "ocf_ttm": -6326384000.0,
@@ -16,9 +16,9 @@
   "beta": 2.27,
   "roe": 32.37,
   "analyst_growth_estimate": 20.0,
-  "forward_eps": 6.99895,
+  "forward_eps": 6.94506,
   "dividend_yield": 0.0,
   "sector_type": "Hardware",
   "currency_code": "USD",
-  "last_updated": "2026-12-29T14:35:17Z"
+  "last_updated": "2026-12-29T23:07:23Z"
 }
