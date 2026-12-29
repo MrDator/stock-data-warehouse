@@ -1,8 +1,8 @@
 {
   "ticker": "NFLX",
   "name": "Netflix, Inc.",
-  "price": 64.745,
-  "market_cap": 265864085504,
+  "price": 64.6,
+  "market_cap": 265268658176,
   "revenue_ttm": 49734633000.0,
   "net_income_ttm": 14766653000.0,
   "ocf_ttm": 12307938000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 0.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-28T15:33:00Z"
+  "last_updated": "2026-12-29T01:29:00Z"
 }

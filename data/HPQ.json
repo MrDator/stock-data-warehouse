@@ -1,8 +1,8 @@
 {
   "ticker": "HPQ",
   "name": "HP Inc.",
-  "price": 32.715,
-  "market_cap": 28979390464,
+  "price": 32.7,
+  "market_cap": 28966105088,
   "revenue_ttm": 60527000000.0,
   "net_income_ttm": 1656000000.0,
   "ocf_ttm": 4668000000.0,
@@ -20,5 +20,5 @@
   "dividend_yield": 376.0,
   "sector_type": "Hardware",
   "currency_code": "USD",
-  "last_updated": "2026-12-28T15:35:21Z"
+  "last_updated": "2026-12-29T01:30:37Z"
 }

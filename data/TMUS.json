@@ -1,8 +1,8 @@
 {
   "ticker": "TMUS",
   "name": "T-Mobile US, Inc.",
-  "price": 172.825,
-  "market_cap": 183068786688,
+  "price": 171.25,
+  "market_cap": 181400436736,
   "revenue_ttm": 93816000000.0,
   "net_income_ttm": 11301000000.0,
   "ocf_ttm": 28717000000.0,
@@ -16,9 +16,9 @@
   "beta": 0.8,
   "roe": 19.35,
   "analyst_growth_estimate": 20.0,
-  "forward_eps": 14.22346,
+  "forward_eps": 14.23631,
   "dividend_yield": 271.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-28T15:33:09Z"
+  "last_updated": "2026-12-29T01:30:43Z"
 }

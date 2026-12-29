@@ -1,8 +1,8 @@
 {
   "ticker": "NOW",
   "name": "ServiceNow, Inc.",
-  "price": 79.9,
-  "market_cap": 82929565696,
+  "price": 79.62,
+  "market_cap": 82638954496,
   "revenue_ttm": 15431000000.0,
   "net_income_ttm": 1445000000.0,
   "ocf_ttm": 5334000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 1037917000,
   "beta": 1.02,
   "roe": 11.85,
-  "analyst_growth_estimate": 44.91,
-  "forward_eps": 4.80519,
+  "analyst_growth_estimate": 44.75,
+  "forward_eps": 4.78563,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-28T15:32:55Z"
+  "last_updated": "2026-12-29T01:30:24Z"
 }
