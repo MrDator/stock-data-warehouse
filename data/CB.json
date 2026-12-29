@@ -1,8 +1,8 @@
 {
   "ticker": "CB",
   "name": "Chubb Limited",
-  "price": 363.79,
-  "market_cap": 138996613120,
+  "price": 363.32,
+  "market_cap": 138817028096,
   "revenue_ttm": 61849000000.0,
   "net_income_ttm": 11228000000.0,
   "ocf_ttm": 17808000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 382079222,
   "beta": 0.8,
   "roe": 14.25,
-  "analyst_growth_estimate": 7.69,
+  "analyst_growth_estimate": 7.68,
   "forward_eps": 29.47391,
   "dividend_yield": 112.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-29T01:30:12Z"
+  "last_updated": "2026-12-29T14:34:07Z"
 }

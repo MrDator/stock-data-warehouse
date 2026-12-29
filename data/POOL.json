@@ -1,8 +1,8 @@
 {
   "ticker": "POOL",
   "name": "Pool Corporation",
-  "price": 198.98,
-  "market_cap": 7107983360,
+  "price": 198.0,
+  "market_cap": 7072975872,
   "revenue_ttm": 5448118000.0,
   "net_income_ttm": 395948000.0,
   "ocf_ttm": 499931000.0,
@@ -17,8 +17,8 @@
   "roe": 30.38,
   "analyst_growth_estimate": 0.46,
   "forward_eps": 11.4727,
-  "dividend_yield": 259.0,
+  "dividend_yield": 261.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-29T01:28:53Z"
+  "last_updated": "2026-12-29T14:30:40Z"
 }
