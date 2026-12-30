@@ -1,8 +1,8 @@
 {
   "ticker": "ALLY",
   "name": "Ally Financial Inc.",
-  "price": 37.59,
-  "market_cap": 11277665280,
+  "price": 36.96,
+  "market_cap": 11088653312,
   "revenue_ttm": 8843000000.0,
   "net_income_ttm": 1489000000.0,
   "ocf_ttm": 4959000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 300017687,
   "beta": 1.14,
   "roe": 9.9,
-  "analyst_growth_estimate": 5.83,
+  "analyst_growth_estimate": 5.71,
   "forward_eps": 5.98958,
   "dividend_yield": 372.0,
   "sector_type": "Financial",
   "currency_code": "USD",
-  "last_updated": "2026-12-30T13:42:00Z"
+  "last_updated": "2026-12-30T23:57:57Z"
 }

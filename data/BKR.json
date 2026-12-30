@@ -1,8 +1,8 @@
 {
   "ticker": "BKR",
   "name": "Baker Hughes Company",
-  "price": 49.14,
-  "market_cap": 48799875072,
+  "price": 48.58,
+  "market_cap": 48243752960,
   "revenue_ttm": 28740000000.0,
   "net_income_ttm": 2898000000.0,
   "ocf_ttm": 4512000000.0,
@@ -16,9 +16,9 @@
   "beta": 1.09,
   "roe": 15.06,
   "analyst_growth_estimate": 10.0,
-  "forward_eps": 2.80969,
+  "forward_eps": 2.8052,
   "dividend_yield": 187.0,
   "sector_type": "Energy/Utility",
   "currency_code": "USD",
-  "last_updated": "2026-12-30T13:44:32Z"
+  "last_updated": "2026-12-30T23:56:33Z"
 }

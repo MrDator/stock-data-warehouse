@@ -1,8 +1,8 @@
 {
   "ticker": "VTR",
   "name": "Ventas, Inc.",
-  "price": 92.23,
-  "market_cap": 48773070848,
+  "price": 91.25,
+  "market_cap": 48254824448,
   "revenue_ttm": 6784366000.0,
   "net_income_ttm": 262064000.0,
   "ocf_ttm": 1912422000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 528820000,
   "beta": 0.75,
   "roe": 1.86,
-  "analyst_growth_estimate": 4.65,
+  "analyst_growth_estimate": 4.61,
   "forward_eps": 0.63,
   "dividend_yield": 226.0,
   "sector_type": "REIT",
   "currency_code": "USD",
-  "last_updated": "2026-12-30T13:38:01Z"
+  "last_updated": "2026-12-30T23:54:19Z"
 }
