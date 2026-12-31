@@ -1,8 +1,8 @@
 {
   "ticker": "STNE",
   "name": "StoneCo Ltd.",
-  "price": 7.13,
-  "market_cap": 1619508864,
+  "price": 7.15,
+  "market_cap": 1624051712,
   "revenue_ttm": 2391738528.41168,
   "net_income_ttm": 555725978.8971851,
   "ocf_ttm": 541882427.174256,
@@ -15,10 +15,10 @@
   "shares_outstanding": 213088926,
   "beta": 1.49,
   "roe": 32.19,
-  "analyst_growth_estimate": 27.42,
+  "analyst_growth_estimate": 27.5,
   "forward_eps": 2.1265676,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-31T13:54:38Z"
+  "last_updated": "2026-12-31T23:07:21Z"
 }

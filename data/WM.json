@@ -1,8 +1,8 @@
 {
   "ticker": "WM",
   "name": "Waste Management, Inc.",
-  "price": 240.8,
-  "market_cap": 95750488064,
+  "price": 240.21,
+  "market_cap": 95515885568,
   "revenue_ttm": 26070000000.0,
   "net_income_ttm": 3070000000.0,
   "ocf_ttm": 6565000000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 397634916,
   "beta": 0.8,
   "roe": 31.68,
-  "analyst_growth_estimate": 13.11,
+  "analyst_growth_estimate": 13.08,
   "forward_eps": 8.94432,
   "dividend_yield": 157.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-31T13:55:24Z"
+  "last_updated": "2026-12-31T23:10:51Z"
 }

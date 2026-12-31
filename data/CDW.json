@@ -1,8 +1,8 @@
 {
   "ticker": "CDW",
   "name": "CDW Corporation",
-  "price": 189.61,
-  "market_cap": 23665094656,
+  "price": 186.96,
+  "market_cap": 23334350848,
   "revenue_ttm": 24517500000.0,
   "net_income_ttm": 1099100000.0,
   "ocf_ttm": 1052300000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 124809323,
   "beta": 0.88,
   "roe": 42.47,
-  "analyst_growth_estimate": 3.78,
+  "analyst_growth_estimate": 3.72,
   "forward_eps": 12.44546,
   "dividend_yield": 143.0,
   "sector_type": "General",
   "currency_code": "USD",
-  "last_updated": "2026-12-31T13:53:44Z"
+  "last_updated": "2026-12-31T23:10:15Z"
 }

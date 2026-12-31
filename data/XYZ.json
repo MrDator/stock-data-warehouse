@@ -1,8 +1,8 @@
 {
   "ticker": "XYZ",
   "name": "Block, Inc.",
-  "price": 72.49,
-  "market_cap": 43821797376,
+  "price": 71.68,
+  "market_cap": 43332136960,
   "revenue_ttm": 25646371000.0,
   "net_income_ttm": 461149000.0,
   "ocf_ttm": 3622581000.0,
@@ -15,10 +15,10 @@
   "shares_outstanding": 544546000,
   "beta": 2.5,
   "roe": 2.02,
-  "analyst_growth_estimate": 11.58,
+  "analyst_growth_estimate": 11.45,
   "forward_eps": 5.40355,
   "dividend_yield": 0.0,
   "sector_type": "SaaS",
   "currency_code": "USD",
-  "last_updated": "2026-12-31T13:52:03Z"
+  "last_updated": "2026-12-31T23:07:32Z"
 }
